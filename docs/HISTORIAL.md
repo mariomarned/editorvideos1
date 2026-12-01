@@ -24,3 +24,12 @@
   - Soporte de variante magenta con footer amarillo (`FONDO_RADIAL_NED_MAGENTA`, `DecoracionUrbanaMemphis` y `PildoraNed` con `variante`, y `public/ned/material/footerNED-amarillo.png`) en `src/videos/ned/componentes/DisenoNed.tsx`.
   - Composición `NedGrandesMarcasReel` (`1080×1920`, 30 fps, `1200` frames / `40.00 s`) en `src/videos/ned/03-grandes-marcas/GrandesMarcasReel.tsx`, sincronizada con la voz de ElevenLabs (`ElevenLabs_2026-11-24T15_50_13_Mrchepe_pvc_s50_sim75_v4.mp3`), música de fondo `Follow Me - The Soundlings.mp3`, subtítulos por palabra en `public/ned/subtitulos/grandes-marcas/grandes-marcas.json` y animación de entrada + efecto de sonido individual para las 9 imágenes (`imagen1.jpeg`..`Imagen9.png`).
   - Libreto completo y textos de publicación en `guiones/ned/03-grandes-marcas.md`.
+
+## 2026-12-01
+- Integración de **HyperFrames** (`v0.9.107` en `devDependencies`) para crear videos HTML/CSS/GSAP deterministas junto a Remotion:
+  - Creación del shim local `scripts/bin/ffprobe` que delega al binario incluido en `@remotion/compositor-darwin-x64` (`n7.1`) usando `HYPERFRAMES_FFPROBE_PATH` en los scripts `hf:*` de `package.json`.
+  - Proyecto de prueba vertical de NED (`1080×1920`, 30 fps, 6 s) en `hyperframes/ned-prueba/` con los colores de marca (`#0E0C14`, `#C4227D`, `#FFE700`), tipografía `Nunito` y logos de NED.
+  - Validación (`npm run hf:check`) y renderizado exitoso en `out/ned/hyperframes-prueba.mp4` (`h264`, `1080×1920`, `30 fps`, `6.0 s`, `589 KB`).
+- Reorganización del espacio de trabajo en dos entornos principales independientes:
+  - **Remotion (`remotion/`):** `remotion/src/proyectos/` (antes `src/videos/`), `remotion/public/`, `remotion/guiones/`, `remotion/out/`, `remotion/remotion.config.ts` y `remotion/tsconfig.json`, con scripts `remotion:dev`, `remotion:build`, `remotion:render` y `remotion:typecheck` en `package.json`.
+  - **HyperFrames (`hyperframes/`):** `hyperframes/proyectos/ned-prueba/`, `hyperframes/guiones/` y `hyperframes/out/ned-prueba.mp4`, gestionados por el runner `scripts/hf.mjs` (`hf:list`, `hf:new`, `hf:preview`, `hf:check`, `hf:render`, `hf:doctor`).

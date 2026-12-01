@@ -94,7 +94,7 @@ function main() {
   const entrada = args.entrada;
   if (!entrada) {
     console.error(
-      "Uso: node scripts/tiempos.mjs --entrada archivo.tiempos.json [--salida public/subtitulos/salida.json] [--fps 30] [--maxPalabras 6]"
+      "Uso: node scripts/tiempos.mjs --entrada archivo.tiempos.json [--salida remotion/public/subtitulos/salida.json] [--fps 30] [--maxPalabras 6]"
     );
     process.exit(1);
   }
@@ -120,7 +120,7 @@ function main() {
   const segmentos = agruparEnSegmentos(palabras, fps, maxPalabras);
   const salida =
     args.salida ||
-    path.join("public/subtitulos", `${path.basename(entrada, ".json")}.segmentos.json`);
+    path.join("remotion/public/subtitulos", `${path.basename(entrada, ".json")}.segmentos.json`);
 
   fs.mkdirSync(path.dirname(salida), { recursive: true });
   fs.writeFileSync(salida, JSON.stringify(segmentos, null, 2));

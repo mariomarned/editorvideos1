@@ -38,7 +38,7 @@ def extraer_short(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Extraer Short vertical 9:16 con FFmpeg")
     parser.add_argument("entrada", help="Video horizontal de entrada")
-    parser.add_argument("--salida", default="out/short.mp4", help="Ruta de salida")
+    parser.add_argument("--salida", default="remotion/out/short.mp4", help="Ruta de salida")
     parser.add_argument("--inicio", help="Tiempo inicial (ej. 00:00:15 o 15)")
     parser.add_argument("--duracion", help="Duración en segundos (ej. 30)")
     args = parser.parse_args()

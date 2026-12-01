@@ -68,7 +68,7 @@ def main() -> None:
     parser.add_argument("--listar", action="store_true", help="Listar voces disponibles en español")
     parser.add_argument("--texto", help="Texto a narrar")
     parser.add_argument("--archivo", help="Archivo .txt/.md con el texto a narrar")
-    parser.add_argument("--salida", default="public/audio/voz.mp3", help="Ruta del MP3 de salida")
+    parser.add_argument("--salida", default="remotion/public/audio/voz.mp3", help="Ruta del MP3 de salida")
     parser.add_argument("--voz", default="es-CO-GonzaloNeural", help="Nombre corto de la voz")
     parser.add_argument("--velocidad", default="+0%", help="Ajuste de velocidad (ej. +10%, -5%)")
     args = parser.parse_args()

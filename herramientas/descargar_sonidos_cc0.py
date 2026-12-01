@@ -11,7 +11,7 @@ import certifi
 SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
 
 
-def buscar_y_descargar(query: str, carpeta: str = "public/audio/cc0", limite: int = 3) -> None:
+def buscar_y_descargar(query: str, carpeta: str = "remotion/public/audio/cc0", limite: int = 3) -> None:
     params = urllib.parse.urlencode(
         {
             "q": query,
@@ -51,7 +51,7 @@ def buscar_y_descargar(query: str, carpeta: str = "public/audio/cc0", limite: in
 def main() -> None:
     parser = argparse.ArgumentParser(description="Descargar sonidos CC0 de Openverse")
     parser.add_argument("query", help="Término de búsqueda (ej. whoosh, pop, click)")
-    parser.add_argument("--carpeta", default="public/audio/cc0", help="Carpeta destino")
+    parser.add_argument("--carpeta", default="remotion/public/audio/cc0", help="Carpeta destino")
     parser.add_argument("--limite", type=int, default=3, help="Cantidad máxima a descargar")
     args = parser.parse_args()
     buscar_y_descargar(args.query, args.carpeta, args.limite)

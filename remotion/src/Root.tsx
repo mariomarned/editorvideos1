@@ -4,9 +4,9 @@ import { MARCA_NED } from "./marcas/ned";
 import { Escena3DEjemplo } from "./composiciones/Escena3DEjemplo";
 import { ShortEjemplo } from "./composiciones/ShortEjemplo";
 import { VideoEjemplo } from "./composiciones/VideoEjemplo";
-import { NedZencilloReel } from "./videos/ned/01-ned-zencillo/NedZencilloReel";
-import { NpsReel } from "./videos/ned/02-nps/NpsReel";
-import { GrandesMarcasReel } from "./videos/ned/03-grandes-marcas/GrandesMarcasReel";
+import { NedZencilloReel } from "./proyectos/ned/01-ned-zencillo/NedZencilloReel";
+import { NpsReel } from "./proyectos/ned/02-nps/NpsReel";
+import { GrandesMarcasReel } from "./proyectos/ned/03-grandes-marcas/GrandesMarcasReel";
 
 export const RemotionRoot: React.FC = () => {
   return (

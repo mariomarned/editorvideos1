@@ -4,9 +4,13 @@
   "description": "Editor de videos programático con Remotion, ElevenLabs, Python (faster-whisper) y FFmpeg",
   "private": true,
   "scripts": {
-    "dev": "remotion studio",
-    "build": "remotion bundle",
-    "render": "remotion render",
+    "remotion:dev": "cd remotion && remotion studio",
+    "remotion:build": "cd remotion && remotion bundle",
+    "remotion:render": "cd remotion && remotion render",
+    "remotion:typecheck": "tsc --noEmit -p remotion/tsconfig.json",
+    "dev": "npm run remotion:dev",
+    "build": "npm run remotion:build",
+    "render": "npm run remotion:render",
     "voces": "node scripts/elevenlabs.mjs voces",
     "voz": "node scripts/elevenlabs.mjs voz",
     "voz-gratis": ".venv/bin/python herramientas/voz_gratis.py",
@@ -17,7 +21,13 @@
     "cortes": ".venv/bin/python herramientas/cortes_silencio.py",
     "shorts": ".venv/bin/python herramientas/extraer_shorts.py",
     "sonido": ".venv/bin/python herramientas/descargar_sonidos_cc0.py",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "npm run remotion:typecheck",
+    "hf:doctor": "node scripts/hf.mjs doctor",
+    "hf:list": "node scripts/hf.mjs list",
+    "hf:new": "node scripts/hf.mjs new",
+    "hf:preview": "node scripts/hf.mjs preview",
+    "hf:check": "node scripts/hf.mjs check",
+    "hf:render": "node scripts/hf.mjs render"
   },
   "dependencies": {
     "@react-three/fiber": "^8.17.10",
@@ -34,6 +44,7 @@
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@types/three": "^0.170.0",
+    "hyperframes": "^0.9.107",
     "typescript": "^5.7.2"
   }
 }

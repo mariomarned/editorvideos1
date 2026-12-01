@@ -61,12 +61,12 @@ async function generarVoz(args) {
     texto = fs.readFileSync(args.archivo, "utf8").trim();
   }
   if (!texto) {
-    console.error('Uso: npm run voz -- --texto "Hola mundo" [--salida public/audio/voz.mp3] [--voz VOICE_ID]');
+    console.error('Uso: npm run voz -- --texto "Hola mundo" [--salida remotion/public/audio/voz.mp3] [--voz VOICE_ID]');
     process.exit(1);
   }
 
   const voiceId = args.voz || DEFAULT_VOICE;
-  const salida = args.salida || "public/audio/voz.mp3";
+  const salida = args.salida || "remotion/public/audio/voz.mp3";
   ensureDirForFile(salida);
 
   const res = await fetch(`${API_BASE}/text-to-speech/${voiceId}/with-timestamps`, {
@@ -115,14 +115,14 @@ async function generarEfecto(args, porDefectoMusica = false) {
   const prompt = args.prompt;
   if (!prompt) {
     const cmd = porDefectoMusica ? "musica" : "efecto";
-    console.error(`Uso: npm run ${cmd} -- --prompt "descripción del sonido" [--duracion 5] [--salida public/audio/${cmd}.mp3]`);
+    console.error(`Uso: npm run ${cmd} -- --prompt "descripción del sonido" [--duracion 5] [--salida remotion/public/audio/${cmd}.mp3]`);
     process.exit(1);
   }
 
   const duracion = Number(args.duracion ?? (porDefectoMusica ? 15 : 3));
   const salida =
     args.salida ||
-    (porDefectoMusica ? "public/audio/musica.mp3" : "public/audio/efecto.mp3");
+    (porDefectoMusica ? "remotion/public/audio/musica.mp3" : "remotion/public/audio/efecto.mp3");
   ensureDirForFile(salida);
 
   const res = await fetch(`${API_BASE}/sound-generation`, {

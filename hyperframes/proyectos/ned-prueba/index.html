@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>NED — Prueba HyperFrames</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg: #0e0c14;
+        --primary: #c4227d;
+        --accent: #ffe700;
+        --text: #ffffff;
+        --text-secondary: #cbd5e1;
+        --card-bg: rgba(14, 12, 20, 0.88);
+        --border: rgba(255, 255, 255, 0.16);
+        --font-body: "Nunito", sans-serif;
+        --font-title: "Nunito", sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--font-body);
+      }
+
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 20% 24%, rgba(196, 34, 125, 0.36) 0%, rgba(196, 34, 125, 0) 52%),
+          radial-gradient(circle at 84% 72%, rgba(255, 231, 0, 0.16) 0%, rgba(255, 231, 0, 0) 46%),
+          var(--bg);
+      }
+
+      .glow-orb {
+        position: absolute;
+        border-radius: 999px;
+        pointer-events: none;
+      }
+
+      .glow-orb--magenta {
+        width: 560px;
+        height: 560px;
+        top: -120px;
+        right: -140px;
+        background: radial-gradient(circle, rgba(196, 34, 125, 0.45) 0%, rgba(196, 34, 125, 0) 70%);
+      }
+
+      .glow-orb--yellow {
+        width: 480px;
+        height: 480px;
+        bottom: 140px;
+        left: -160px;
+        background: radial-gradient(circle, rgba(255, 231, 0, 0.22) 0%, rgba(255, 231, 0, 0) 72%);
+      }
+
+      .accent-bar {
+        position: absolute;
+        left: 80px;
+        right: 140px;
+        height: 4px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+        opacity: 0.7;
+      }
+
+      .accent-bar--top {
+        top: 210px;
+      }
+
+      .accent-bar--bottom {
+        bottom: 510px;
+      }
+
+      /* Safe zone container for TikTok / Reels / Shorts */
+      .stage {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        height: 100%;
+        padding: 250px 140px 550px 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        text-align: center;
+      }
+
+      /* Beat 1: Logo + Pill */
+      .brand-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+        margin-top: 12px;
+      }
+
+      .logo-wrap {
+        padding: 24px 40px;
+        border-radius: 36px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 2px solid var(--border);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      .logo-img {
+        display: block;
+        width: 320px;
+        height: auto;
+      }
+
+      .pill-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        padding: 16px 32px;
+        border-radius: 999px;
+        background: var(--primary);
+        color: var(--text);
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        box-shadow: 0 12px 32px rgba(196, 34, 125, 0.45);
+      }
+
+      .pill-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 999px;
+        background: var(--accent);
+      }
+
+      /* Beat 2: Headline */
+      .headline-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        max-width: 820px;
+      }
+
+      .headline {
+        font-family: var(--font-title);
+        font-size: 72px;
+        font-weight: 900;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        color: var(--text);
+      }
+
+      .headline .highlight-yellow {
+        color: var(--accent);
+      }
+
+      .headline .highlight-magenta {
+        display: inline-block;
+        padding: 4px 22px;
+        border-radius: 18px;
+        background: var(--primary);
+        color: var(--text);
+      }
+
+      .subcopy {
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 1.38;
+        color: var(--text-secondary);
+        max-width: 760px;
+      }
+
+      /* Beat 3: CTA Card */
+      .cta-card {
+        width: 100%;
+        max-width: 760px;
+        padding: 28px 36px;
+        border-radius: 32px;
+        background: var(--card-bg);
+        border: 2px solid rgba(255, 231, 0, 0.45);
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .cta-left {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        text-align: left;
+      }
+
+      .cta-icon {
+        width: 72px;
+        height: 72px;
+        border-radius: 20px;
+        object-fit: contain;
+        background: rgba(255, 255, 255, 0.06);
+        padding: 8px;
+      }
+
+      .cta-url {
+        font-family: var(--font-title);
+        font-size: 40px;
+        font-weight: 800;
+        color: var(--accent);
+        line-height: 1.1;
+      }
+
+      .cta-handle {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--text-secondary);
+        margin-top: 4px;
+      }
+
+      .cta-tag {
+        padding: 16px 26px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #14111d;
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="6"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div class="glow-orb glow-orb--magenta"></div>
+      <div class="glow-orb glow-orb--yellow"></div>
+      <div class="accent-bar accent-bar--top"></div>
+      <div class="accent-bar accent-bar--bottom"></div>
+
+      <main class="stage">
+        <section id="beat-brand" class="brand-block">
+          <div id="logo-wrap" class="logo-wrap">
+            <img class="logo-img" src="assets/logoned5.png" alt="Logo NED" />
+          </div>
+          <div id="pill-badge" class="pill-badge">
+            <span class="pill-dot"></span>
+            <span>Marketplace social de lealtad</span>
+          </div>
+        </section>
+
+        <section id="beat-headline" class="headline-block">
+          <h1 class="headline">
+            <span class="line-1">Más clientes ·</span><br />
+            <span class="line-2 highlight-yellow">Más ventas ·</span><br />
+            <span class="line-3 highlight-magenta">Más juntos</span>
+          </h1>
+          <p id="subcopy" class="subcopy">
+            Conecta tu negocio con clientes reales y haz crecer tu comunidad.
+          </p>
+        </section>
+
+        <section id="beat-cta" class="cta-card">
+          <div class="cta-left">
+            <img class="cta-icon" src="assets/LogoNEDico.png" alt="Icono NED" />
+            <div>
+              <div class="cta-url">www.ned.mobi</div>
+              <div class="cta-handle">@ned</div>
+            </div>
+          </div>
+          <div class="cta-tag">Únete hoy</div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // Beat 1 (0.0s - 1.5s): Logo visible at frame 0 + Pill entrance
+      tl.fromTo(
+        "#logo-wrap",
+        { scale: 0.96, y: 10 },
+        { scale: 1, y: 0, duration: 0.55, ease: "power3.out" },
+        0
+      )
+        .fromTo(
+          "#pill-badge",
+          { opacity: 0, y: 20, scale: 0.94 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" },
+          0.35
+        )
+        // Beat 2 (1.2s - 3.2s): Headline + Subcopy
+        .fromTo(
+          ".line-1",
+          { opacity: 0, y: 28 },
+          { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+          1.2
+        )
+        .fromTo(
+          ".line-2",
+          { opacity: 0, y: 28 },
+          { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+          1.5
+        )
+        .fromTo(
+          ".line-3",
+          { opacity: 0, scale: 0.88, y: 20 },
+          { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)" },
+          1.85
+        )
+        .fromTo(
+          "#subcopy",
+          { opacity: 0, y: 18 },
+          { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" },
+          2.35
+        )
+        // Beat 3 (3.4s - 6.0s): CTA Card + Hold (>= 2.5s on screen)
+        .fromTo(
+          "#beat-cta",
+          { opacity: 0, y: 36, scale: 0.95 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "power3.out" },
+          3.4
+        )
+        .to(
+          ".cta-tag",
+          { scale: 1.06, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" },
+          4.4
+        )
+        .to({}, { duration: 1.0 }, 5.0);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

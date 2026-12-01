@@ -62,7 +62,7 @@ def transcribir(
     ruta_salida = (
         Path(salida)
         if salida
-        else Path("public/subtitulos") / f"{Path(entrada).stem}.palabras.json"
+        else Path("remotion/public/subtitulos") / f"{Path(entrada).stem}.palabras.json"
     )
     ruta_salida.parent.mkdir(parents=True, exist_ok=True)
     ruta_salida.write_text(

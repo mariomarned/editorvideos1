@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+DIR="$(ls -d "$ROOT"/node_modules/@remotion/compositor-darwin-* 2>/dev/null | head -n 1)"
+if [ -z "$DIR" ] || [ ! -x "$DIR/ffprobe" ]; then
+  echo "ffprobe not found in node_modules/@remotion/compositor-darwin-*" >&2
+  exit 1
+fi
+export DYLD_LIBRARY_PATH="$DIR${DYLD_LIBRARY_PATH:+:$DYLD_LIBRARY_PATH}"
+exec "$DIR/ffprobe" "$@"
