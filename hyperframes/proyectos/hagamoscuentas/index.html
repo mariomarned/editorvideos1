@@ -1,0 +1,1193 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>NED — Hagamos Cuentas (HyperFrames)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --yellow: #ffe700;
+        --magenta: #c4227d;
+        --dark: #1e1e24;
+        --cream: #faf9f6;
+        --white: #ffffff;
+        --mint: #b8f2c6;
+        --font-display: "Plus Jakarta Sans", sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--magenta);
+        font-family: var(--font-display);
+      }
+
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+
+      /* Top progress bar */
+      .top-progress-track {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 8px;
+        background: rgba(30, 30, 36, 0.2);
+        z-index: 60;
+      }
+
+      .top-progress-fill {
+        width: 100%;
+        height: 100%;
+        background: var(--yellow);
+        transform-origin: left center;
+        transform: scaleX(0);
+      }
+
+      /* Scene layers */
+      .scene {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        padding: 96px 56px 330px;
+        overflow: hidden;
+        visibility: hidden;
+        opacity: 0;
+      }
+
+      .scene--magenta {
+        background: var(--magenta);
+        align-items: center;
+        justify-content: center;
+      }
+
+      .scene--cream {
+        background: var(--cream);
+      }
+
+      .scene--center {
+        justify-content: center;
+      }
+
+      /* Dot grid backdrop */
+      .dot-grid {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background-size: 34px 34px;
+      }
+
+      .dot-grid--magenta {
+        background-image: radial-gradient(rgba(255, 255, 255, 0.14) 2.2px, transparent 2.2px);
+      }
+
+      .dot-grid--cream {
+        background-image: radial-gradient(rgba(30, 30, 36, 0.08) 2.2px, transparent 2.2px);
+      }
+
+      .deco-ring {
+        position: absolute;
+        top: -70px;
+        right: -60px;
+        width: 240px;
+        height: 240px;
+        border-radius: 999px;
+        pointer-events: none;
+      }
+
+      .deco-ring--magenta {
+        border: 6px solid rgba(255, 231, 0, 0.35);
+      }
+
+      .deco-ring--cream {
+        border: 6px solid rgba(196, 34, 125, 0.16);
+      }
+
+      .deco-spark {
+        position: absolute;
+        pointer-events: none;
+      }
+
+      .deco-spark--tl {
+        top: 320px;
+        left: 34px;
+      }
+
+      .deco-spark--br {
+        bottom: 420px;
+        right: 42px;
+      }
+
+      /* Soft Neubrutalism cards */
+      .nb-card {
+        position: relative;
+        background: var(--white);
+        border: 4px solid var(--dark);
+        border-radius: 28px;
+        box-shadow: 8px 8px 0px var(--magenta);
+      }
+
+      .nb-card--accent {
+        overflow: hidden;
+      }
+
+      .nb-accent-bar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 10px;
+        border-bottom: 3px solid var(--dark);
+      }
+
+      /* Scene 1 */
+      .logo-pill {
+        padding: 16px 34px;
+        border-radius: 999px;
+        box-shadow: 8px 8px 0px var(--dark);
+        margin-bottom: 48px;
+        z-index: 2;
+      }
+
+      .logo-pill img {
+        width: 210px;
+        height: auto;
+        display: block;
+      }
+
+      .s1-headline {
+        text-align: center;
+        line-height: 1.06;
+        letter-spacing: -0.02em;
+        text-shadow: 6px 6px 0px var(--dark);
+        z-index: 2;
+      }
+
+      .s1-line1 {
+        color: var(--white);
+        font-size: 74px;
+        font-weight: 800;
+      }
+
+      .s1-line2 {
+        color: var(--yellow);
+        font-size: 82px;
+        font-weight: 800;
+        margin-top: 10px;
+      }
+
+      .s1-badge {
+        margin-top: 56px;
+        padding: 22px 44px;
+        background: var(--yellow);
+        box-shadow: 10px 10px 0px var(--dark);
+        display: inline-flex;
+        align-items: center;
+        gap: 18px;
+        transform: rotate(-2.5deg);
+        z-index: 2;
+      }
+
+      .s1-badge span {
+        font-size: 44px;
+        font-weight: 800;
+        color: var(--dark);
+        letter-spacing: -0.01em;
+      }
+
+      /* Scene 2 */
+      .s2-wrap {
+        gap: 34px;
+      }
+
+      .s2-hero {
+        padding: 56px 48px 48px;
+        box-shadow: 14px 14px 0px var(--magenta);
+        z-index: 2;
+      }
+
+      .s2-tag {
+        display: inline-flex;
+        align-items: center;
+        background: var(--mint);
+        border: 3px solid var(--dark);
+        border-radius: 999px;
+        padding: 10px 26px;
+        font-weight: 800;
+        font-size: 28px;
+        color: var(--dark);
+        margin-bottom: 28px;
+      }
+
+      .s2-copy {
+        font-size: 56px;
+        font-weight: 800;
+        color: var(--dark);
+        line-height: 1.14;
+        letter-spacing: -0.02em;
+      }
+
+      .s2-highlight {
+        background: var(--yellow);
+        padding: 2px 12px;
+        border-radius: 12px;
+      }
+
+      .s2-pillars {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        z-index: 2;
+      }
+
+      .pillar-card {
+        padding: 24px 18px;
+        text-align: center;
+        box-shadow: 8px 8px 0px var(--dark);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        opacity: 0;
+      }
+
+      .pillar-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 999px;
+        background: var(--white);
+        border: 3px solid var(--dark);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .pillar-title {
+        font-size: 30px;
+        font-weight: 800;
+        color: var(--dark);
+      }
+
+      .pillar-detail {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--dark);
+        opacity: 0.85;
+      }
+
+      /* Scene 3 */
+      .s3-scene {
+        padding: 56px 46px 320px;
+      }
+
+      .receipt-card {
+        background: var(--dark);
+        box-shadow: 10px 10px 0px var(--magenta);
+        padding: 24px 32px 20px;
+        margin-bottom: 26px;
+        z-index: 2;
+      }
+
+      .receipt-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .receipt-eyebrow {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--mint);
+        letter-spacing: 0.04em;
+      }
+
+      .receipt-label {
+        font-size: 30px;
+        font-weight: 800;
+        color: var(--white);
+        margin-top: 4px;
+      }
+
+      .receipt-counter {
+        background: var(--yellow);
+        border: 3px solid var(--white);
+        border-radius: 18px;
+        padding: 10px 24px;
+        font-size: 44px;
+        font-weight: 800;
+        color: var(--dark);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .receipt-bar-track {
+        margin-top: 16px;
+        height: 10px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.16);
+        overflow: hidden;
+      }
+
+      .receipt-bar-fill {
+        width: 8%;
+        height: 100%;
+        border-radius: 999px;
+        background: var(--yellow);
+      }
+
+      .cost-list {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        z-index: 2;
+      }
+
+      .cost-card {
+        padding: 18px 24px;
+        overflow: hidden;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        opacity: 0;
+      }
+
+      .cost-sheen {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          110deg,
+          transparent 25%,
+          rgba(255, 231, 0, 0.45) 50%,
+          transparent 75%
+        );
+        transform: translateX(-135%);
+        pointer-events: none;
+      }
+
+      .cost-left {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        min-width: 0;
+      }
+
+      .cost-icon-box {
+        width: 68px;
+        height: 68px;
+        border-radius: 18px;
+        border: 3px solid var(--dark);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .cost-badge {
+        display: inline-block;
+        border: 2.5px solid var(--dark);
+        border-radius: 999px;
+        padding: 3px 14px;
+        font-size: 22px;
+        font-weight: 800;
+        color: var(--dark);
+        letter-spacing: 0.02em;
+      }
+
+      .cost-title {
+        font-size: 31px;
+        font-weight: 800;
+        margin-top: 5px;
+        color: var(--dark);
+        line-height: 1.15;
+      }
+
+      .cost-sub {
+        font-size: 24px;
+        font-weight: 600;
+        color: rgba(30, 30, 36, 0.72);
+        margin-top: 2px;
+      }
+
+      .cost-price {
+        background: var(--cream);
+        border: 3px solid var(--dark);
+        border-radius: 16px;
+        padding: 10px 18px;
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--magenta);
+        text-align: right;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      /* Scene 4 */
+      .s4-scene {
+        align-items: center;
+        justify-content: center;
+      }
+
+      .s4-other-wrap {
+        position: relative;
+        width: 100%;
+        z-index: 2;
+      }
+
+      .s4-other-card {
+        background: var(--magenta);
+        box-shadow: 14px 14px 0px var(--dark);
+        padding: 50px 44px;
+        color: var(--white);
+        text-align: center;
+        width: 100%;
+      }
+
+      .s4-other-eyebrow {
+        font-size: 30px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        color: var(--yellow);
+      }
+
+      .s4-other-amount {
+        font-size: 70px;
+        font-weight: 800;
+        margin-top: 14px;
+        line-height: 1.05;
+      }
+
+      .s4-other-sub {
+        font-size: 32px;
+        font-weight: 700;
+        margin-top: 10px;
+      }
+
+      .s4-slash-svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+
+      .s4-stamp {
+        margin-top: -26px;
+        padding: 42px 44px;
+        background: var(--yellow);
+        box-shadow: 14px 14px 0px var(--magenta);
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        transform: rotate(-2.2deg) scale(0);
+        opacity: 0;
+        z-index: 3;
+      }
+
+      .s4-stamp-icon {
+        width: 78px;
+        height: 78px;
+        border-radius: 20px;
+        background: var(--white);
+        border: 3px solid var(--dark);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px;
+      }
+
+      .s4-stamp-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .s4-stamp-text {
+        font-size: 52px;
+        font-weight: 800;
+        color: var(--dark);
+        line-height: 1.12;
+      }
+
+      /* Scene 5 */
+      .s5-scene {
+        justify-content: center;
+        gap: 26px;
+      }
+
+      .s5-hero {
+        padding: 52px 44px 44px;
+        box-shadow: 14px 14px 0px var(--magenta);
+        z-index: 2;
+      }
+
+      .s5-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: var(--yellow);
+        border: 3px solid var(--dark);
+        border-radius: 999px;
+        padding: 10px 24px;
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--dark);
+      }
+
+      .s5-copy {
+        font-size: 50px;
+        font-weight: 800;
+        margin-top: 24px;
+        line-height: 1.14;
+        color: var(--dark);
+      }
+
+      .s5-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+      }
+
+      .s5-chip {
+        background: var(--cream);
+        border: 3px solid var(--dark);
+        border-radius: 999px;
+        padding: 8px 20px;
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--dark);
+      }
+
+      .s5-future-card {
+        padding: 26px 32px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        z-index: 2;
+        opacity: 0;
+      }
+
+      .s5-future-left {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .s5-future-icon {
+        width: 62px;
+        height: 62px;
+        border-radius: 16px;
+        background: var(--white);
+        border: 3px solid var(--dark);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .s5-future-title {
+        font-size: 34px;
+        font-weight: 800;
+        color: var(--dark);
+      }
+
+      .s5-pill {
+        border: 3px solid var(--dark);
+        border-radius: 999px;
+        padding: 6px 18px;
+        font-size: 24px;
+        font-weight: 800;
+      }
+
+      /* Scene 6 */
+      .s6-card {
+        padding: 56px 48px 50px;
+        box-shadow: 16px 16px 0px var(--dark);
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        z-index: 2;
+      }
+
+      .s6-logo {
+        width: 230px;
+        height: auto;
+        margin-bottom: 28px;
+      }
+
+      .s6-title {
+        font-size: 38px;
+        font-weight: 800;
+        color: var(--dark);
+        line-height: 1.2;
+      }
+
+      .s6-search {
+        margin-top: 34px;
+        padding: 22px 42px;
+        background: var(--yellow);
+        box-shadow: 8px 8px 0px var(--dark);
+        display: inline-flex;
+        align-items: center;
+        gap: 18px;
+        border-radius: 999px;
+      }
+
+      .s6-search span {
+        font-size: 60px;
+        font-weight: 800;
+        color: var(--dark);
+        letter-spacing: -0.02em;
+      }
+
+      .s6-slogan {
+        margin-top: 38px;
+        background: var(--cream);
+        border: 3px solid var(--dark);
+        border-radius: 999px;
+        padding: 12px 30px;
+        font-size: 30px;
+        font-weight: 800;
+        color: var(--magenta);
+      }
+
+      /* Persistent NED Footer */
+      .footer-ned {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 300px;
+        z-index: 40;
+        pointer-events: none;
+      }
+
+      .footer-ned svg {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+      }
+
+      .footer-img-wrap {
+        position: absolute;
+        bottom: 14px;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 28px;
+      }
+
+      .footer-img-wrap img {
+        width: 100%;
+        max-height: 225px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="64"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- Audio tracks: Voz a los 2.00s + SFX sincronizados -->
+      <audio id="audio-voiceover" src="assets/voiceover.mp3" data-start="2" data-duration="61.23" data-volume="1"></audio>
+      <audio id="audio-pop-p1" src="assets/pop.mp3" data-start="12.57" data-duration="0.45" data-volume="0.32"></audio>
+      <audio id="audio-pop-p2" src="assets/pop.mp3" data-start="13.4" data-duration="0.45" data-volume="0.32"></audio>
+      <audio id="audio-pop-p3" src="assets/pop.mp3" data-start="14.43" data-duration="0.45" data-volume="0.32"></audio>
+      <audio id="audio-pop-c1" src="assets/pop.mp3" data-start="17.43" data-duration="0.45" data-volume="0.42"></audio>
+      <audio id="audio-pop-c2" src="assets/pop.mp3" data-start="21.97" data-duration="0.45" data-volume="0.42"></audio>
+      <audio id="audio-pop-c3" src="assets/pop.mp3" data-start="25.73" data-duration="0.45" data-volume="0.42"></audio>
+      <audio id="audio-pop-c4" src="assets/pop.mp3" data-start="28.6" data-duration="0.45" data-volume="0.42"></audio>
+      <audio id="audio-pop-c5" src="assets/pop.mp3" data-start="32.67" data-duration="0.45" data-volume="0.42"></audio>
+      <audio id="audio-whoosh-stamp" src="assets/whoosh.mp3" data-start="41.9" data-duration="1.5" data-volume="0.4"></audio>
+      <audio id="audio-pop-misiones" src="assets/pop.mp3" data-start="50" data-duration="0.45" data-volume="0.4"></audio>
+      <audio id="audio-pop-vip" src="assets/pop.mp3" data-start="52.17" data-duration="0.45" data-volume="0.4"></audio>
+      <audio id="audio-whoosh-cta" src="assets/whoosh.mp3" data-start="55.73" data-duration="1.5" data-volume="0.35"></audio>
+
+      <!-- Barra superior de progreso -->
+      <div class="top-progress-track">
+        <div id="top-progress" class="top-progress-fill"></div>
+      </div>
+
+      <!-- ESCENA 1: EL GANCHO (0.00s - 7.23s) -->
+      <section id="scene-1" class="scene scene--magenta" style="visibility: visible; opacity: 1;">
+        <div class="dot-grid dot-grid--magenta"></div>
+        <div class="deco-ring deco-ring--magenta"></div>
+        <svg class="deco-spark deco-spark--tl" width="42" height="42" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4-6.4-2.1 6.4-2.1L12 2z" fill="#FFE700" stroke="#1E1E24" stroke-width="2" />
+        </svg>
+        <svg class="deco-spark deco-spark--br" width="36" height="36" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4-6.4-2.1 6.4-2.1L12 2z" fill="#B8F2C6" stroke="#1E1E24" stroke-width="2" />
+        </svg>
+
+        <div id="s1-logo" class="nb-card logo-pill">
+          <img src="assets/logoned5.png" alt="Logo NED" />
+        </div>
+
+        <div id="s1-headline" class="s1-headline">
+          <div class="s1-line1">¿CUÁNTO CUESTA FIDELIZAR</div>
+          <div class="s1-line2">COMO LOS GRANDES?</div>
+        </div>
+
+        <div id="s1-badge" class="nb-card s1-badge">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="2" width="16" height="20" rx="3" stroke="#1E1E24" stroke-width="2.5" />
+            <rect x="7.5" y="5.5" width="9" height="4" rx="1" fill="#1E1E24" />
+            <circle cx="8.5" cy="13" r="1.2" fill="#1E1E24" />
+            <circle cx="12" cy="13" r="1.2" fill="#1E1E24" />
+            <circle cx="15.5" cy="13" r="1.2" fill="#1E1E24" />
+            <circle cx="8.5" cy="17" r="1.2" fill="#1E1E24" />
+            <circle cx="12" cy="17" r="1.2" fill="#1E1E24" />
+            <circle cx="15.5" cy="17" r="1.2" fill="#1E1E24" />
+          </svg>
+          <span>HAGAMOS CUENTAS</span>
+        </div>
+      </section>
+
+      <!-- ESCENA 2: EL PROPÓSITO (7.23s - 15.97s) -->
+      <section id="scene-2" class="scene scene--cream scene--center s2-wrap">
+        <div class="dot-grid dot-grid--cream"></div>
+        <div class="deco-ring deco-ring--cream"></div>
+
+        <div id="s2-hero" class="nb-card nb-card--accent s2-hero">
+          <div class="nb-accent-bar" style="background: #ffe700;"></div>
+          <div class="s2-tag">PROPÓSITO NED</div>
+          <div class="s2-copy">
+            Tecnología de <span class="s2-highlight">grandes marcas</span>, simple y sin enredos para tu negocio tradicional.
+          </div>
+        </div>
+
+        <div class="s2-pillars">
+          <div id="pillar-1" class="nb-card pillar-card" style="background: #ffe700;">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1E1E24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </div>
+            <div class="pillar-title">Simple</div>
+            <div class="pillar-detail">Listo rápido</div>
+          </div>
+          <div id="pillar-2" class="nb-card pillar-card" style="background: #b8f2c6;">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1E1E24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </div>
+            <div class="pillar-title">Sin enredos</div>
+            <div class="pillar-detail">En tu celular</div>
+          </div>
+          <div id="pillar-3" class="nb-card pillar-card" style="background: #ffffff;">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1E1E24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </div>
+            <div class="pillar-title">Sin costo</div>
+            <div class="pillar-detail">Nivel Pro</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ESCENA 3: LA FACTURA DE COSTOS (15.97s - 36.93s) -->
+      <section id="scene-3" class="scene scene--cream s3-scene">
+        <div class="dot-grid dot-grid--cream"></div>
+
+        <div class="nb-card receipt-card">
+          <div class="receipt-top">
+            <div>
+              <div class="receipt-eyebrow">SI LO CONTRATAS POR FUERA</div>
+              <div class="receipt-label">TOTAL MENSUAL:</div>
+            </div>
+            <div id="receipt-counter" class="receipt-counter">$60.000</div>
+          </div>
+          <div class="receipt-bar-track">
+            <div id="receipt-bar" class="receipt-bar-fill"></div>
+          </div>
+        </div>
+
+        <div class="cost-list">
+          <!-- Card 1 -->
+          <div id="cost-1" class="nb-card cost-card" style="box-shadow: 8px 8px 0px #c4227d;">
+            <div class="cost-sheen"></div>
+            <div class="cost-left">
+              <div class="cost-icon-box" style="background: #ffe700;">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z" fill="#FFE700" stroke="#1E1E24" stroke-width="2.5" stroke-linejoin="round" /></svg>
+              </div>
+              <div>
+                <span class="cost-badge" style="background: #ffe700;">PUNTOS</span>
+                <div class="cost-title">Plan de Puntos</div>
+                <div class="cost-sub">Plataforma + comisiones</div>
+              </div>
+            </div>
+            <div class="cost-price">$60K – $4.5M + 2.5%</div>
+          </div>
+
+          <!-- Card 2 -->
+          <div id="cost-2" class="nb-card cost-card" style="box-shadow: 8px 8px 0px #ffe700;">
+            <div class="cost-sheen"></div>
+            <div class="cost-left">
+              <div class="cost-icon-box" style="background: #b8f2c6;">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><circle cx="9" cy="7.5" r="3.5" stroke="#1E1E24" stroke-width="2.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" stroke="#1E1E24" stroke-width="2.5" stroke-linecap="round" /><circle cx="17.5" cy="8.5" r="2.5" stroke="#1E1E24" stroke-width="2.5" /><path d="M17.5 14a5 5 0 0 1 4 5.5" stroke="#1E1E24" stroke-width="2.5" stroke-linecap="round" /></svg>
+              </div>
+              <div>
+                <span class="cost-badge" style="background: #b8f2c6;">REFERIDOS</span>
+                <div class="cost-title">Programa Referidos</div>
+                <div class="cost-sub">Suscripción + bonos</div>
+              </div>
+            </div>
+            <div class="cost-price">$38K – $330K + %</div>
+          </div>
+
+          <!-- Card 3 -->
+          <div id="cost-3" class="nb-card cost-card" style="box-shadow: 8px 8px 0px #c4227d;">
+            <div class="cost-sheen"></div>
+            <div class="cost-left">
+              <div class="cost-icon-box" style="background: #ffe700;">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="3" y="8" width="18" height="4" rx="1" stroke="#1E1E24" stroke-width="2.5" /><path d="M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8M12 8v13" stroke="#1E1E24" stroke-width="2.5" /><path d="M12 8H8.5a2.5 2.5 0 1 1 0-5C11 3 12 8 12 8zM12 8h3.5a2.5 2.5 0 1 0 0-5C13 3 12 8 12 8z" stroke="#1E1E24" stroke-width="2.5" /></svg>
+              </div>
+              <div>
+                <span class="cost-badge" style="background: #ffe700;">CUMPLEAÑOS</span>
+                <div class="cost-title">WhatsApp / SMS Auto</div>
+                <div class="cost-sub">Envíos mensuales</div>
+              </div>
+            </div>
+            <div class="cost-price">$210.000 / mes</div>
+          </div>
+
+          <!-- Card 4 -->
+          <div id="cost-4" class="nb-card cost-card" style="box-shadow: 8px 8px 0px #ffe700;">
+            <div class="cost-sheen"></div>
+            <div class="cost-left">
+              <div class="cost-icon-box" style="background: #faf9f6;">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="#1E1E24" stroke-width="2.5" stroke-linecap="round" /><circle cx="9" cy="6" r="2.3" fill="#FFE700" stroke="#1E1E24" stroke-width="2.2" /><circle cx="15" cy="12" r="2.3" fill="#C4227D" stroke="#1E1E24" stroke-width="2.2" /><circle cx="10" cy="18" r="2.3" fill="#B8F2C6" stroke="#1E1E24" stroke-width="2.2" /></svg>
+              </div>
+              <div>
+                <span class="cost-badge" style="background: #faf9f6;">CAJA & SORTEOS</span>
+                <div class="cost-title">Integración POS / Medida</div>
+                <div class="cost-sub">Código y soporte técnico</div>
+              </div>
+            </div>
+            <div class="cost-price">Desarrollo Extra</div>
+          </div>
+
+          <!-- Card 5 -->
+          <div id="cost-5" class="nb-card cost-card" style="box-shadow: 8px 8px 0px #c4227d;">
+            <div class="cost-sheen"></div>
+            <div class="cost-left">
+              <div class="cost-icon-box" style="background: #b8f2c6;">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M12 20.5s-7.5-4.7-9.2-9.2C1.6 8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.8 1.3-1.7 3-2.8 5-2.8 3.4 0 5.4 3.5 4.2 6.8-1.7 4.5-9.2 9.2-9.2 9.2z" fill="#C4227D" stroke="#1E1E24" stroke-width="2.5" stroke-linejoin="round" /></svg>
+              </div>
+              <div>
+                <span class="cost-badge" style="background: #b8f2c6;">9 – 10 PROMOTORES</span>
+                <div class="cost-title">Encuestas NPS Auto</div>
+                <div class="cost-sub">Medición de experiencia</div>
+              </div>
+            </div>
+            <div class="cost-price">$1M – $4M / mes</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ESCENA 4: EL REMATE (36.93s - 45.80s) -->
+      <section id="scene-4" class="scene scene--cream s4-scene">
+        <div class="dot-grid dot-grid--cream"></div>
+
+        <div class="s4-other-wrap">
+          <div class="nb-card s4-other-card">
+            <div class="s4-other-eyebrow">OTRAS PLATAFORMAS</div>
+            <div class="s4-other-amount">$2M a $8.5M</div>
+            <div class="s4-other-sub">¡CADA MES!</div>
+          </div>
+          <svg class="s4-slash-svg" viewBox="0 0 900 280">
+            <line
+              id="s4-slash-line"
+              x1="60"
+              y1="230"
+              x2="840"
+              y2="50"
+              stroke="#FFE700"
+              stroke-width="18"
+              stroke-linecap="round"
+              stroke-dasharray="810"
+              stroke-dashoffset="810"
+            />
+          </svg>
+        </div>
+
+        <div id="s4-stamp" class="nb-card s4-stamp">
+          <div class="s4-stamp-icon">
+            <img src="assets/LogoNEDico.png" alt="Icono NED" />
+          </div>
+          <div class="s4-stamp-text">EN NED LO TIENES TODO SIN PAGAR MILLONADAS</div>
+        </div>
+      </section>
+
+      <!-- ESCENA 5: MARKETPLACE DEL BARRIO + LO QUE VIENE (45.80s - 55.73s) -->
+      <section id="scene-5" class="scene scene--cream s5-scene">
+        <div class="dot-grid dot-grid--cream"></div>
+
+        <div class="nb-card nb-card--accent s5-hero">
+          <div class="nb-accent-bar" style="background: #c4227d;"></div>
+          <div class="s5-tag">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 9l1.5-5h15L21 9" stroke="#1E1E24" stroke-width="2.5" stroke-linejoin="round" /><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" stroke="#1E1E24" stroke-width="2.5" /><path d="M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8" stroke="#1E1E24" stroke-width="2.5" /></svg>
+            <span>EL MARKETPLACE DEL BARRIO</span>
+          </div>
+          <div class="s5-copy">
+            Muestra tus productos y servicios a todos tus vecinos.
+          </div>
+          <div class="s5-chips">
+            <div class="s5-chip">Cafés y Panaderías</div>
+            <div class="s5-chip">Belleza y Salud</div>
+            <div class="s5-chip">Comercio Local</div>
+          </div>
+        </div>
+
+        <div id="s5-misiones" class="nb-card s5-future-card" style="background: #ffe700; box-shadow: 10px 10px 0px #c4227d;">
+          <div class="s5-future-left">
+            <div class="s5-future-icon">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#1E1E24" stroke-width="2.5" /><circle cx="12" cy="12" r="5" stroke="#1E1E24" stroke-width="2.5" /><circle cx="12" cy="12" r="2" fill="#C4227D" /></svg>
+            </div>
+            <div class="s5-future-title">Misiones para tus clientes</div>
+          </div>
+          <span class="s5-pill" style="background: #c4227d; color: #ffffff;">PRONTO</span>
+        </div>
+
+        <div id="s5-vip" class="nb-card s5-future-card" style="background: #b8f2c6; box-shadow: 10px 10px 0px #1e1e24;">
+          <div class="s5-future-left">
+            <div class="s5-future-icon">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4L3 18z" fill="#FFE700" stroke="#1E1E24" stroke-width="2.5" stroke-linejoin="round" /><path d="M4 21h16" stroke="#1E1E24" stroke-width="2.5" stroke-linecap="round" /></svg>
+            </div>
+            <div class="s5-future-title">Promociones clientes VIP</div>
+          </div>
+          <span class="s5-pill" style="background: #ffe700; color: #1e1e24;">VIP</span>
+        </div>
+      </section>
+
+      <!-- ESCENA 6: CIERRE Y CTA (55.73s - 64.00s) -->
+      <section id="scene-6" class="scene scene--magenta scene--center">
+        <div class="dot-grid dot-grid--magenta"></div>
+
+        <div id="s6-card" class="nb-card nb-card--accent s6-card">
+          <div class="nb-accent-bar" style="background: #ffe700;"></div>
+          <img class="s6-logo" src="assets/logoned5.png" alt="Logo NED" />
+          <div class="s6-title">Descárgala gratis en tu tienda de aplicaciones:</div>
+          <div id="s6-search" class="nb-card s6-search">
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#1E1E24" stroke-width="2.8" /><path d="M20 20l-3.8-3.8" stroke="#1E1E24" stroke-width="2.8" stroke-linecap="round" /></svg>
+            <span>nedleal</span>
+          </div>
+          <div class="s6-slogan">“Disfruta el poder de la Lealtad”</div>
+        </div>
+      </section>
+
+      <!-- Footer oficial NED permanente -->
+      <div class="footer-ned">
+        <svg width="1080" height="300" viewBox="0 0 1080 300">
+          <path d="M0,64 Q540,-18 1080,56 L1080,300 L0,300 Z" fill="#C4227D" />
+          <path id="footer-stroke" d="M0,64 Q540,-18 1080,56" fill="none" stroke="#FFE700" stroke-width="6" />
+        </svg>
+        <div class="footer-img-wrap">
+          <img src="assets/footerNED.png" alt="Descarga NED en Google Play y App Store" />
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // Barra de progreso global (0s -> 64s)
+      tl.to("#top-progress", { scaleX: 1, duration: 64, ease: "none" }, 0);
+
+      // Escena 1 visible desde t=0 (frame 0 con contenido)
+      tl.fromTo(
+        "#s1-logo",
+        { scale: 0.94, y: 12 },
+        { scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)" },
+        0
+      )
+        .fromTo(
+          "#s1-headline",
+          { y: 24 },
+          { y: 0, duration: 0.45, ease: "power3.out" },
+          0.15
+        )
+        .fromTo(
+          "#s1-badge",
+          { scale: 0.9, rotation: -6 },
+          { scale: 1, rotation: -2.5, duration: 0.5, ease: "back.out(1.8)" },
+          0.45
+        );
+
+      // Transición a Escena 2 (7.23s)
+      tl.set("#scene-1", { autoAlpha: 0 }, 7.23)
+        .set("#scene-2", { autoAlpha: 1 }, 7.23)
+        .set("#footer-stroke", { attr: { stroke: "#1E1E24" } }, 7.23)
+        .fromTo(
+          "#s2-hero",
+          { scale: 0.92, y: 30 },
+          { scale: 1, y: 0, duration: 0.5, ease: "back.out(1.5)" },
+          7.23
+        );
+
+      // Pilares de Escena 2 sincronizados con la voz (12.57s, 13.40s, 14.43s)
+      [
+        { id: "#pillar-1", t: 12.57 },
+        { id: "#pillar-2", t: 13.4 },
+        { id: "#pillar-3", t: 14.43 },
+      ].forEach(({ id, t }) => {
+        tl.fromTo(
+          id,
+          { opacity: 0, y: 36, scale: 0.84, rotation: -8 },
+          { opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.42, ease: "back.out(1.9)" },
+          t
+        );
+      });
+
+      // Transición a Escena 3 (15.97s)
+      tl.set("#scene-2", { autoAlpha: 0 }, 15.97)
+        .set("#scene-3", { autoAlpha: 1 }, 15.97);
+
+      // Contador dinámico + barra de presupuesto (17.43s -> 36.17s)
+      const counterObj = { val: 60000 };
+      const counterEl = document.getElementById("receipt-counter");
+      tl.to(
+        counterObj,
+        {
+          val: 8500000,
+          duration: 18.74,
+          ease: "none",
+          onUpdate: () => {
+            counterEl.textContent = "$" + Math.round(counterObj.val).toLocaleString("es-CO");
+          },
+        },
+        17.43
+      ).to(
+        "#receipt-bar",
+        { width: "100%", duration: 18.74, ease: "none" },
+        17.43
+      );
+
+      // 5 tarjetas con entrada direccional alternada, destello diagonal y rebote de ícono/precio
+      [
+        { id: "#cost-1", t: 17.43, fromLeft: true },
+        { id: "#cost-2", t: 21.97, fromLeft: false },
+        { id: "#cost-3", t: 25.73, fromLeft: true },
+        { id: "#cost-4", t: 28.6, fromLeft: false },
+        { id: "#cost-5", t: 32.67, fromLeft: true },
+      ].forEach(({ id, t, fromLeft }) => {
+        tl.fromTo(
+          id,
+          {
+            opacity: 0,
+            x: fromLeft ? -130 : 130,
+            rotation: fromLeft ? -4 : 4,
+            scale: 0.88,
+          },
+          {
+            opacity: 1,
+            x: 0,
+            rotation: 0,
+            scale: 1,
+            duration: 0.48,
+            ease: "back.out(1.85)",
+          },
+          t
+        )
+          .fromTo(
+            `${id} .cost-sheen`,
+            { xPercent: -100 },
+            { xPercent: 180, duration: 0.55, ease: "power2.out" },
+            t + 0.05
+          )
+          .fromTo(
+            `${id} .cost-icon-box`,
+            { scale: 0.45, rotation: -16 },
+            { scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.2)" },
+            t + 0.06
+          )
+          .fromTo(
+            `${id} .cost-price`,
+            { scale: 0.72 },
+            { scale: 1, duration: 0.38, ease: "back.out(2)" },
+            t + 0.12
+          );
+      });
+
+      // Transición a Escena 4 (36.93s)
+      tl.set("#scene-3", { autoAlpha: 0 }, 36.93)
+        .set("#scene-4", { autoAlpha: 1 }, 36.93)
+        .to(
+          "#s4-slash-line",
+          { strokeDashoffset: 0, duration: 0.9, ease: "power3.out" },
+          40.83
+        )
+        .fromTo(
+          "#s4-stamp",
+          { opacity: 0, scale: 0.55, rotation: -8 },
+          { opacity: 1, scale: 1, rotation: -2.2, duration: 0.5, ease: "back.out(1.9)" },
+          41.9
+        );
+
+      // Transición a Escena 5 (45.80s)
+      tl.set("#scene-4", { autoAlpha: 0 }, 45.8)
+        .set("#scene-5", { autoAlpha: 1 }, 45.8)
+        .fromTo(
+          "#s5-misiones",
+          { opacity: 0, x: -100, scale: 0.9 },
+          { opacity: 1, x: 0, scale: 1, duration: 0.45, ease: "back.out(1.8)" },
+          50.0
+        )
+        .fromTo(
+          "#s5-vip",
+          { opacity: 0, x: 100, scale: 0.9 },
+          { opacity: 1, x: 0, scale: 1, duration: 0.45, ease: "back.out(1.8)" },
+          52.17
+        );
+
+      // Transición a Escena 6 (55.73s)
+      tl.set("#scene-5", { autoAlpha: 0 }, 55.73)
+        .set("#scene-6", { autoAlpha: 1 }, 55.73)
+        .set("#footer-stroke", { attr: { stroke: "#FFE700" } }, 55.73)
+        .fromTo(
+          "#s6-card",
+          { scale: 0.9, y: 24 },
+          { scale: 1, y: 0, duration: 0.5, ease: "back.out(1.6)" },
+          55.73
+        )
+        .to(
+          "#s6-search",
+          { scale: 1.03, duration: 0.6, yoyo: true, repeat: 9, ease: "sine.inOut" },
+          56.4
+        );
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

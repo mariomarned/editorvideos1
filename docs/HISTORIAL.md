@@ -33,3 +33,7 @@
 - Reorganización del espacio de trabajo en dos entornos principales independientes:
   - **Remotion (`remotion/`):** `remotion/src/proyectos/` (antes `src/videos/`), `remotion/public/`, `remotion/guiones/`, `remotion/out/`, `remotion/remotion.config.ts` y `remotion/tsconfig.json`, con scripts `remotion:dev`, `remotion:build`, `remotion:render` y `remotion:typecheck` en `package.json`.
   - **HyperFrames (`hyperframes/`):** `hyperframes/proyectos/ned-prueba/`, `hyperframes/guiones/` y `hyperframes/out/ned-prueba.mp4`, gestionados por el runner `scripts/hf.mjs` (`hf:list`, `hf:new`, `hf:preview`, `hf:check`, `hf:render`, `hf:doctor`).
+- Creación e implementación del proyecto **Hagamos Cuentas** (`remotion/src/proyectos/ned/04-hagamoscuentas/`):
+  - Composición `NedHagamosCuentasReel` (`1080×1920`, 30 fps, `1680` frames / `56.00 s`) con estética Soft Neubrutalism + Corporate Memphis (`theme.ts`, `NeubrutalCard.tsx`, `UrbanPresenter.tsx` con lip-sync automático por amplitud de audio y `Plus Jakarta Sans` via `@remotion/google-fonts`).
+  - Audio placeholder silencioso de 56 s en `remotion/public/ned/audio/hagamoscuentas/voiceover.mp3` y guion completo en `remotion/guiones/ned/04-hagamoscuentas.md`.
+- Creación de la versión equivalente en **HyperFrames** (`hyperframes/proyectos/hagamoscuentas/`, `64.00 s`, `1080×1920`) con GSAP, audio de ElevenLabs desde los `2.00 s`, efectos SFX (`pop.mp3`, `whoosh.mp3`), entrada direccional + barrido de brillo en tarjetas y `footerNED.png`, validada con `npm run hf:check -- hagamoscuentas`.

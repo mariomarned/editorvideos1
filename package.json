@@ -4,10 +4,10 @@
   "description": "Editor de videos programático con Remotion, ElevenLabs, Python (faster-whisper) y FFmpeg",
   "private": true,
   "scripts": {
-    "remotion:dev": "cd remotion && remotion studio",
-    "remotion:build": "cd remotion && remotion bundle",
-    "remotion:render": "cd remotion && remotion render",
-    "remotion:typecheck": "tsc --noEmit -p remotion/tsconfig.json",
+    "remotion:dev": "remotion studio remotion/src/index.ts --config=remotion/remotion.config.ts --public-dir=remotion/public",
+    "remotion:build": "remotion bundle remotion/src/index.ts --config=remotion/remotion.config.ts --public-dir=remotion/public",
+    "remotion:render": "remotion render remotion/src/index.ts --config=remotion/remotion.config.ts --public-dir=remotion/public",
+    "remotion:typecheck": "tsc --noEmit",
     "dev": "npm run remotion:dev",
     "build": "npm run remotion:build",
     "render": "npm run remotion:render",
@@ -32,6 +32,7 @@
   "dependencies": {
     "@react-three/fiber": "^8.17.10",
     "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "4.0.545",
     "@remotion/media-utils": "^4.0.0",
     "@remotion/three": "^4.0.0",
     "dotenv": "^16.4.7",

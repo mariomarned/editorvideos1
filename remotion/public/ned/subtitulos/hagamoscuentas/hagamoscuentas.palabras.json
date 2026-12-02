@@ -1,0 +1,641 @@
+{
+  "idioma": "es",
+  "texto": "¿Cuánto cuesta fidelizar clientes como las grandes marcas? Hagamos cuentas. En Ed llevamos esa misma tecnología profesional a los negocios tradicionales, simple, sin enredos y sin costo. Por fuera pagarias, plan de puntos, hasta cuatro millones y medio más comisiones. Programa de referidos hasta 330 mil. Comple años automáticos, 210 mil. Sorteos e integración en caja, desarrollo aparte. Y en cuestras de satisfacción hasta cuatro millones al mes. En total, entre dos y ocho millones y medio cada mes. En Ed lo tienes todo sin pagar millonadas. Además, muestras tus productos en el marketplace del barrio y pronto tendrás misiones para tus clientes y promociones exclusivas para tus VIP. Descargan Ed gratis en tu tienda de aplicaciones. Buscala como nedleal y disfruta el poder de la lealtad.",
+  "palabras": [
+    {
+      "palabra": "¿Cuánto",
+      "inicioSeg": 0.0,
+      "finSeg": 0.42
+    },
+    {
+      "palabra": "cuesta",
+      "inicioSeg": 0.42,
+      "finSeg": 0.74
+    },
+    {
+      "palabra": "fidelizar",
+      "inicioSeg": 0.74,
+      "finSeg": 1.24
+    },
+    {
+      "palabra": "clientes",
+      "inicioSeg": 1.24,
+      "finSeg": 1.84
+    },
+    {
+      "palabra": "como",
+      "inicioSeg": 1.84,
+      "finSeg": 2.06
+    },
+    {
+      "palabra": "las",
+      "inicioSeg": 2.06,
+      "finSeg": 2.3
+    },
+    {
+      "palabra": "grandes",
+      "inicioSeg": 2.3,
+      "finSeg": 2.82
+    },
+    {
+      "palabra": "marcas?",
+      "inicioSeg": 2.82,
+      "finSeg": 3.26
+    },
+    {
+      "palabra": "Hagamos",
+      "inicioSeg": 3.78,
+      "finSeg": 4.16
+    },
+    {
+      "palabra": "cuentas.",
+      "inicioSeg": 4.16,
+      "finSeg": 4.74
+    },
+    {
+      "palabra": "En",
+      "inicioSeg": 5.22,
+      "finSeg": 5.32
+    },
+    {
+      "palabra": "Ed",
+      "inicioSeg": 5.32,
+      "finSeg": 5.64
+    },
+    {
+      "palabra": "llevamos",
+      "inicioSeg": 5.64,
+      "finSeg": 6.2
+    },
+    {
+      "palabra": "esa",
+      "inicioSeg": 6.2,
+      "finSeg": 6.72
+    },
+    {
+      "palabra": "misma",
+      "inicioSeg": 6.72,
+      "finSeg": 7.2
+    },
+    {
+      "palabra": "tecnología",
+      "inicioSeg": 7.2,
+      "finSeg": 7.6
+    },
+    {
+      "palabra": "profesional",
+      "inicioSeg": 7.6,
+      "finSeg": 8.4
+    },
+    {
+      "palabra": "a",
+      "inicioSeg": 8.4,
+      "finSeg": 8.7
+    },
+    {
+      "palabra": "los",
+      "inicioSeg": 8.7,
+      "finSeg": 8.88
+    },
+    {
+      "palabra": "negocios",
+      "inicioSeg": 8.88,
+      "finSeg": 9.32
+    },
+    {
+      "palabra": "tradicionales,",
+      "inicioSeg": 9.32,
+      "finSeg": 10.24
+    },
+    {
+      "palabra": "simple,",
+      "inicioSeg": 10.58,
+      "finSeg": 11.08
+    },
+    {
+      "palabra": "sin",
+      "inicioSeg": 11.4,
+      "finSeg": 11.54
+    },
+    {
+      "palabra": "enredos",
+      "inicioSeg": 11.54,
+      "finSeg": 12.12
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 12.12,
+      "finSeg": 12.42
+    },
+    {
+      "palabra": "sin",
+      "inicioSeg": 12.42,
+      "finSeg": 12.84
+    },
+    {
+      "palabra": "costo.",
+      "inicioSeg": 12.84,
+      "finSeg": 13.4
+    },
+    {
+      "palabra": "Por",
+      "inicioSeg": 13.96,
+      "finSeg": 14.08
+    },
+    {
+      "palabra": "fuera",
+      "inicioSeg": 14.08,
+      "finSeg": 14.36
+    },
+    {
+      "palabra": "pagarias,",
+      "inicioSeg": 14.36,
+      "finSeg": 14.88
+    },
+    {
+      "palabra": "plan",
+      "inicioSeg": 15.42,
+      "finSeg": 15.52
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 15.52,
+      "finSeg": 15.68
+    },
+    {
+      "palabra": "puntos,",
+      "inicioSeg": 15.68,
+      "finSeg": 16.0
+    },
+    {
+      "palabra": "hasta",
+      "inicioSeg": 16.46,
+      "finSeg": 16.72
+    },
+    {
+      "palabra": "cuatro",
+      "inicioSeg": 16.72,
+      "finSeg": 17.32
+    },
+    {
+      "palabra": "millones",
+      "inicioSeg": 17.32,
+      "finSeg": 17.64
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 17.64,
+      "finSeg": 17.94
+    },
+    {
+      "palabra": "medio",
+      "inicioSeg": 17.94,
+      "finSeg": 18.24
+    },
+    {
+      "palabra": "más",
+      "inicioSeg": 18.24,
+      "finSeg": 18.68
+    },
+    {
+      "palabra": "comisiones.",
+      "inicioSeg": 18.68,
+      "finSeg": 19.5
+    },
+    {
+      "palabra": "Programa",
+      "inicioSeg": 19.96,
+      "finSeg": 20.42
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 20.42,
+      "finSeg": 20.52
+    },
+    {
+      "palabra": "referidos",
+      "inicioSeg": 20.52,
+      "finSeg": 21.02
+    },
+    {
+      "palabra": "hasta",
+      "inicioSeg": 21.02,
+      "finSeg": 21.7
+    },
+    {
+      "palabra": "330",
+      "inicioSeg": 21.7,
+      "finSeg": 22.7
+    },
+    {
+      "palabra": "mil.",
+      "inicioSeg": 22.7,
+      "finSeg": 23.24
+    },
+    {
+      "palabra": "Comple",
+      "inicioSeg": 23.72,
+      "finSeg": 24.06
+    },
+    {
+      "palabra": "años",
+      "inicioSeg": 24.06,
+      "finSeg": 24.3
+    },
+    {
+      "palabra": "automáticos,",
+      "inicioSeg": 24.3,
+      "finSeg": 25.04
+    },
+    {
+      "palabra": "210",
+      "inicioSeg": 25.38,
+      "finSeg": 26.02
+    },
+    {
+      "palabra": "mil.",
+      "inicioSeg": 26.02,
+      "finSeg": 26.6
+    },
+    {
+      "palabra": "Sorteos",
+      "inicioSeg": 26.6,
+      "finSeg": 27.7
+    },
+    {
+      "palabra": "e",
+      "inicioSeg": 27.7,
+      "finSeg": 27.86
+    },
+    {
+      "palabra": "integración",
+      "inicioSeg": 27.86,
+      "finSeg": 28.38
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 28.38,
+      "finSeg": 28.54
+    },
+    {
+      "palabra": "caja,",
+      "inicioSeg": 28.54,
+      "finSeg": 28.86
+    },
+    {
+      "palabra": "desarrollo",
+      "inicioSeg": 29.24,
+      "finSeg": 29.54
+    },
+    {
+      "palabra": "aparte.",
+      "inicioSeg": 29.54,
+      "finSeg": 30.52
+    },
+    {
+      "palabra": "Y",
+      "inicioSeg": 30.68,
+      "finSeg": 30.76
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 30.76,
+      "finSeg": 30.9
+    },
+    {
+      "palabra": "cuestras",
+      "inicioSeg": 30.9,
+      "finSeg": 31.36
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 31.36,
+      "finSeg": 31.48
+    },
+    {
+      "palabra": "satisfacción",
+      "inicioSeg": 31.48,
+      "finSeg": 32.12
+    },
+    {
+      "palabra": "hasta",
+      "inicioSeg": 32.12,
+      "finSeg": 32.7
+    },
+    {
+      "palabra": "cuatro",
+      "inicioSeg": 32.7,
+      "finSeg": 33.4
+    },
+    {
+      "palabra": "millones",
+      "inicioSeg": 33.4,
+      "finSeg": 33.8
+    },
+    {
+      "palabra": "al",
+      "inicioSeg": 33.8,
+      "finSeg": 34.18
+    },
+    {
+      "palabra": "mes.",
+      "inicioSeg": 34.18,
+      "finSeg": 34.38
+    },
+    {
+      "palabra": "En",
+      "inicioSeg": 34.94,
+      "finSeg": 35.2
+    },
+    {
+      "palabra": "total,",
+      "inicioSeg": 35.2,
+      "finSeg": 35.52
+    },
+    {
+      "palabra": "entre",
+      "inicioSeg": 35.84,
+      "finSeg": 36.14
+    },
+    {
+      "palabra": "dos",
+      "inicioSeg": 36.14,
+      "finSeg": 36.48
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 36.48,
+      "finSeg": 36.86
+    },
+    {
+      "palabra": "ocho",
+      "inicioSeg": 36.86,
+      "finSeg": 37.42
+    },
+    {
+      "palabra": "millones",
+      "inicioSeg": 37.42,
+      "finSeg": 37.76
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 37.76,
+      "finSeg": 38.02
+    },
+    {
+      "palabra": "medio",
+      "inicioSeg": 38.02,
+      "finSeg": 38.36
+    },
+    {
+      "palabra": "cada",
+      "inicioSeg": 38.36,
+      "finSeg": 38.82
+    },
+    {
+      "palabra": "mes.",
+      "inicioSeg": 38.82,
+      "finSeg": 39.34
+    },
+    {
+      "palabra": "En",
+      "inicioSeg": 39.9,
+      "finSeg": 40.08
+    },
+    {
+      "palabra": "Ed",
+      "inicioSeg": 40.08,
+      "finSeg": 40.38
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 40.38,
+      "finSeg": 40.72
+    },
+    {
+      "palabra": "tienes",
+      "inicioSeg": 40.72,
+      "finSeg": 41.06
+    },
+    {
+      "palabra": "todo",
+      "inicioSeg": 41.06,
+      "finSeg": 41.56
+    },
+    {
+      "palabra": "sin",
+      "inicioSeg": 41.56,
+      "finSeg": 42.16
+    },
+    {
+      "palabra": "pagar",
+      "inicioSeg": 42.16,
+      "finSeg": 42.56
+    },
+    {
+      "palabra": "millonadas.",
+      "inicioSeg": 42.56,
+      "finSeg": 43.24
+    },
+    {
+      "palabra": "Además,",
+      "inicioSeg": 43.8,
+      "finSeg": 44.16
+    },
+    {
+      "palabra": "muestras",
+      "inicioSeg": 44.62,
+      "finSeg": 44.96
+    },
+    {
+      "palabra": "tus",
+      "inicioSeg": 44.96,
+      "finSeg": 45.14
+    },
+    {
+      "palabra": "productos",
+      "inicioSeg": 45.14,
+      "finSeg": 45.44
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 45.44,
+      "finSeg": 45.78
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 45.78,
+      "finSeg": 45.94
+    },
+    {
+      "palabra": "marketplace",
+      "inicioSeg": 45.94,
+      "finSeg": 46.3
+    },
+    {
+      "palabra": "del",
+      "inicioSeg": 46.3,
+      "finSeg": 46.78
+    },
+    {
+      "palabra": "barrio",
+      "inicioSeg": 46.78,
+      "finSeg": 47.12
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 47.12,
+      "finSeg": 47.54
+    },
+    {
+      "palabra": "pronto",
+      "inicioSeg": 47.54,
+      "finSeg": 48.0
+    },
+    {
+      "palabra": "tendrás",
+      "inicioSeg": 48.0,
+      "finSeg": 48.54
+    },
+    {
+      "palabra": "misiones",
+      "inicioSeg": 48.54,
+      "finSeg": 49.06
+    },
+    {
+      "palabra": "para",
+      "inicioSeg": 49.06,
+      "finSeg": 49.22
+    },
+    {
+      "palabra": "tus",
+      "inicioSeg": 49.22,
+      "finSeg": 49.44
+    },
+    {
+      "palabra": "clientes",
+      "inicioSeg": 49.44,
+      "finSeg": 49.96
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 49.96,
+      "finSeg": 50.16
+    },
+    {
+      "palabra": "promociones",
+      "inicioSeg": 50.16,
+      "finSeg": 50.88
+    },
+    {
+      "palabra": "exclusivas",
+      "inicioSeg": 50.88,
+      "finSeg": 52.14
+    },
+    {
+      "palabra": "para",
+      "inicioSeg": 52.14,
+      "finSeg": 52.42
+    },
+    {
+      "palabra": "tus",
+      "inicioSeg": 52.42,
+      "finSeg": 52.7
+    },
+    {
+      "palabra": "VIP.",
+      "inicioSeg": 52.7,
+      "finSeg": 52.96
+    },
+    {
+      "palabra": "Descargan",
+      "inicioSeg": 53.74,
+      "finSeg": 54.4
+    },
+    {
+      "palabra": "Ed",
+      "inicioSeg": 54.4,
+      "finSeg": 54.6
+    },
+    {
+      "palabra": "gratis",
+      "inicioSeg": 54.6,
+      "finSeg": 55.12
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 55.12,
+      "finSeg": 55.3
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 55.3,
+      "finSeg": 55.42
+    },
+    {
+      "palabra": "tienda",
+      "inicioSeg": 55.42,
+      "finSeg": 55.72
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 55.72,
+      "finSeg": 55.88
+    },
+    {
+      "palabra": "aplicaciones.",
+      "inicioSeg": 55.88,
+      "finSeg": 56.58
+    },
+    {
+      "palabra": "Buscala",
+      "inicioSeg": 57.0,
+      "finSeg": 57.36
+    },
+    {
+      "palabra": "como",
+      "inicioSeg": 57.36,
+      "finSeg": 57.66
+    },
+    {
+      "palabra": "nedleal",
+      "inicioSeg": 57.66,
+      "finSeg": 58.46
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 58.46,
+      "finSeg": 58.82
+    },
+    {
+      "palabra": "disfruta",
+      "inicioSeg": 58.82,
+      "finSeg": 59.58
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 59.58,
+      "finSeg": 59.72
+    },
+    {
+      "palabra": "poder",
+      "inicioSeg": 59.72,
+      "finSeg": 60.2
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 60.2,
+      "finSeg": 60.46
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 60.46,
+      "finSeg": 60.58
+    },
+    {
+      "palabra": "lealtad.",
+      "inicioSeg": 60.58,
+      "finSeg": 61.12
+    }
+  ]
+}

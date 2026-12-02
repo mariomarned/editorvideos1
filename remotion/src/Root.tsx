@@ -7,6 +7,7 @@ import { VideoEjemplo } from "./composiciones/VideoEjemplo";
 import { NedZencilloReel } from "./proyectos/ned/01-ned-zencillo/NedZencilloReel";
 import { NpsReel } from "./proyectos/ned/02-nps/NpsReel";
 import { GrandesMarcasReel } from "./proyectos/ned/03-grandes-marcas/GrandesMarcasReel";
+import { HagamosCuentasReel } from "./proyectos/ned/04-hagamoscuentas/HagamosCuentasReel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -43,6 +44,14 @@ export const RemotionRoot: React.FC = () => {
             tituloGancho: "grandes marcas",
             llamadoAccion: "DESCARGA LA APP",
           }}
+        />
+        <Composition
+          id="NedHagamosCuentasReel"
+          component={HagamosCuentasReel}
+          durationInFrames={1920}
+          fps={MARCA_NED.video.fps}
+          width={MARCA_NED.video.vertical.width}
+          height={MARCA_NED.video.vertical.height}
         />
       </Folder>
 

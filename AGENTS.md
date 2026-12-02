@@ -28,7 +28,7 @@ El espacio de trabajo está dividido en dos entornos independientes de creación
 - **Remotion (`remotion/`):**
   - Previsualizar en estudio: `npm run remotion:dev` (o `npm run dev`)
   - Verificar tipos TypeScript: `npm run remotion:typecheck` (o `npm run typecheck`)
-  - Renderizar video: `npm run remotion:render -- src/index.ts ShortEjemplo out/short-ejemplo.mp4`
+  - Renderizar video: `npm run remotion:render -- ShortEjemplo remotion/out/short-ejemplo.mp4`
 - **HyperFrames (`hyperframes/proyectos/`):**
   - Diagnóstico de entorno: `npm run hf:doctor`
   - Listar proyectos: `npm run hf:list`
