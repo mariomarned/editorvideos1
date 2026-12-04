@@ -57,7 +57,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="NedSimpleComoIaReel"
           component={SimpleComoIaReel}
-          durationInFrames={840}
+          durationInFrames={830}
           fps={MARCA_NED.video.fps}
           width={MARCA_NED.video.vertical.width}
           height={MARCA_NED.video.vertical.height}

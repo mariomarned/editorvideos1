@@ -29,10 +29,126 @@ const THEME = {
   font: `${plusJakartaSans}, ${MARCA_NED.tipografia.principal}`,
 } as const;
 
-const TOTAL_FRAMES = 840; // 28.00 s @ 30 fps
+const TOTAL_FRAMES = 830; // 27.67 s @ 30 fps
+const TRANSITION_FRAMES = 10;
 
 const SFX_POP = staticFile("audio/cc0/blip-plock-pop.mp3");
 const SFX_WHOOSH = staticFile("audio/cc0/Deep_Whoosh_1.mp3");
+const BG_MUSIC = staticFile(
+  "ned/audio/musicafondo/Taking Flight - Blue Deer Studio.mp3"
+);
+const CLIP3_CLEAN_AUDIO = staticFile(
+  "ned/audio/simple-como-ia/3-voz-limpia.mp3"
+);
+
+const clipAudioVolume = (
+  frame: number,
+  duration: number,
+  fadeIn: boolean,
+  fadeOut: boolean
+) => {
+  const inVol = fadeIn
+    ? interpolate(frame, [0, TRANSITION_FRAMES], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      })
+    : 1;
+  const outVol = fadeOut
+    ? interpolate(frame, [duration - TRANSITION_FRAMES, duration], [1, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      })
+    : 1;
+  return Math.min(inVol, outVol);
+};
+
+const ClipTransitionWrapper: React.FC<{
+  durationInFrames: number;
+  fadeIn?: boolean;
+  fadeOut?: boolean;
+  children: React.ReactNode;
+}> = ({ durationInFrames, fadeIn = true, fadeOut = true, children }) => {
+  const frame = useCurrentFrame();
+
+  const opacityIn = fadeIn
+    ? interpolate(frame, [0, TRANSITION_FRAMES], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      })
+    : 1;
+  const opacityOut = fadeOut
+    ? interpolate(
+        frame,
+        [durationInFrames - TRANSITION_FRAMES, durationInFrames],
+        [1, 0],
+        {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        }
+      )
+    : 1;
+  const opacity = Math.min(opacityIn, opacityOut);
+
+  const scaleIn = fadeIn
+    ? interpolate(frame, [0, TRANSITION_FRAMES + 4], [1.04, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      })
+    : 1;
+  const scaleOut = fadeOut
+    ? interpolate(
+        frame,
+        [durationInFrames - TRANSITION_FRAMES, durationInFrames],
+        [1, 1.025],
+        {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        }
+      )
+    : 1;
+  const scale = fadeOut && frame >= durationInFrames - TRANSITION_FRAMES ? scaleOut : scaleIn;
+
+  return (
+    <AbsoluteFill
+      style={{
+        opacity,
+        transform: `scale(${scale})`,
+      }}
+    >
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+const TransitionSweep: React.FC = () => {
+  const frame = useCurrentFrame();
+  const progress = interpolate(frame, [0, 12], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const opacity = interpolate(frame, [0, 4, 12], [0, 0.22, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const translateX = interpolate(progress, [0, 1], [-1200, 1200]);
+
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", overflow: "hidden", zIndex: 35 }}>
+      <div
+        style={{
+          position: "absolute",
+          top: "-25%",
+          left: 0,
+          width: 440,
+          height: "150%",
+          background: `linear-gradient(90deg, transparent 0%, ${THEME.yellow} 45%, ${THEME.magenta} 65%, transparent 100%)`,
+          opacity,
+          transform: `translateX(${translateX}px) rotate(18deg)`,
+        }}
+      />
+    </AbsoluteFill>
+  );
+};
 
 const IconRobot: React.FC<{ size?: number; color?: string }> = ({
   size = 34,
@@ -496,10 +612,15 @@ const Scene4Overlay: React.FC = () => {
 
   const typedChars = Math.min(
     7,
-    Math.max(0, Math.floor(interpolate(frame, [96, 132], [0, 7], {
-      extrapolateLeft: "clamp",
-      extrapolateRight: "clamp",
-    })))
+    Math.max(
+      0,
+      Math.floor(
+        interpolate(frame, [96, 132], [0, 7], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        })
+      )
+    )
   );
 
   const showCursor = frame < 144 && Math.floor(frame / 8) % 2 === 0;
@@ -539,7 +660,12 @@ const Scene5Outro: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const fade = interpolate(frame, [0, 8], [0, 1], {
+  const fade = interpolate(frame, [0, 12], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  const slideY = interpolate(frame, [0, 12], [32, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -555,6 +681,7 @@ const Scene5Outro: React.FC = () => {
       style={{
         backgroundColor: THEME.magenta,
         opacity: fade,
+        transform: `translateY(${slideY}px)`,
         paddingBottom: 250,
         paddingLeft: 64,
         paddingRight: 64,
@@ -599,8 +726,8 @@ const Scene5Outro: React.FC = () => {
 };
 
 /**
- * Reel "Simple como IA" de NED con 4 clips de avatar, overlays discretos
- * Soft Neubrutalism sincronizados y banda curva inferior oficial.
+ * Reel "Simple como IA" de NED con 4 clips de avatar, transiciones suaves,
+ * voz limpia en clip 3, música de fondo y overlays Soft Neubrutalism.
  */
 export const SimpleComoIaReel: React.FC = () => {
   const frame = useCurrentFrame();
@@ -613,66 +740,104 @@ export const SimpleComoIaReel: React.FC = () => {
         fontFamily: THEME.font,
       }}
     >
-      {/* Escena 1: 1.mp4 (0:00.00 - 0:06.30) */}
-      <Sequence from={0} durationInFrames={189}>
-        <AbsoluteFill>
+      {/* Escena 1: 1.mp4 (0 – 195) */}
+      <Sequence from={0} durationInFrames={195}>
+        <ClipTransitionWrapper durationInFrames={195} fadeIn={false} fadeOut>
           <OffthreadVideo
             src={staticFile("ned/material/simple-como-ia/1.mp4")}
+            volume={(f) => clipAudioVolume(f, 195, false, true)}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
           <Scene1Overlay />
-        </AbsoluteFill>
+        </ClipTransitionWrapper>
       </Sequence>
       <Sequence from={12} durationInFrames={30}>
         <Audio src={SFX_POP} volume={0.25} />
       </Sequence>
 
-      {/* Escena 2: 2.mp4 (0:06.30 - 0:12.80, recorta 0.20s iniciales) */}
-      <Sequence from={189} durationInFrames={195}>
-        <AbsoluteFill>
+      {/* Escena 2: 2.mp4 (185 – 386, recorta 0.20s iniciales) */}
+      <Sequence from={185} durationInFrames={201}>
+        <ClipTransitionWrapper durationInFrames={201} fadeIn fadeOut>
           <OffthreadVideo
             src={staticFile("ned/material/simple-como-ia/2.mp4")}
             startFrom={6}
+            volume={(f) => clipAudioVolume(f, 201, true, true)}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
           <Scene2Overlay />
-        </AbsoluteFill>
+        </ClipTransitionWrapper>
       </Sequence>
-      <Sequence from={325} durationInFrames={30}>
+      <Sequence from={321} durationInFrames={30}>
         <Audio src={SFX_POP} volume={0.22} />
       </Sequence>
 
-      {/* Escena 3: 3.mp4 (0:12.80 - 0:19.80) */}
-      <Sequence from={384} durationInFrames={210}>
-        <AbsoluteFill>
+      {/* Escena 3: 3.mp4 (376 – 586, video silenciado + voz limpia) */}
+      <Sequence from={376} durationInFrames={210}>
+        <ClipTransitionWrapper durationInFrames={210} fadeIn fadeOut>
           <OffthreadVideo
             src={staticFile("ned/material/simple-como-ia/3.mp4")}
+            muted
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
+          <Audio
+            src={CLIP3_CLEAN_AUDIO}
+            volume={(f) => clipAudioVolume(f, 210, true, true)}
+          />
           <Scene3Overlay />
-        </AbsoluteFill>
+        </ClipTransitionWrapper>
       </Sequence>
-      <Sequence from={564} durationInFrames={30}>
+      <Sequence from={556} durationInFrames={30}>
         <Audio src={SFX_POP} volume={0.28} />
       </Sequence>
 
-      {/* Escena 4: 4.mp4 (0:19.80 - 0:26.50) */}
-      <Sequence from={594} durationInFrames={201}>
-        <AbsoluteFill>
+      {/* Escena 4: 4.mp4 (576 – 782) */}
+      <Sequence from={576} durationInFrames={206}>
+        <ClipTransitionWrapper durationInFrames={206} fadeIn fadeOut>
           <OffthreadVideo
             src={staticFile("ned/material/simple-como-ia/4.mp4")}
+            volume={(f) => clipAudioVolume(f, 206, true, true)}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
           <Scene4Overlay />
-        </AbsoluteFill>
+        </ClipTransitionWrapper>
       </Sequence>
-      <Sequence from={678} durationInFrames={40}>
+      <Sequence from={660} durationInFrames={40}>
         <Audio src={SFX_WHOOSH} volume={0.22} />
       </Sequence>
 
-      {/* Escena 5: Remate de marca NED (0:26.50 - 0:28.00) */}
-      <Sequence from={795} durationInFrames={45}>
+      {/* Escena 5: Remate de marca NED (772 – 830) */}
+      <Sequence from={772} durationInFrames={58}>
         <Scene5Outro />
+      </Sequence>
+
+      {/* Barridos de transición + whoosh suave en cada corte */}
+      {[185, 376, 576, 772].map((cutFrame) => (
+        <React.Fragment key={cutFrame}>
+          <Sequence from={cutFrame} durationInFrames={12}>
+            <TransitionSweep />
+          </Sequence>
+          <Sequence from={cutFrame} durationInFrames={28}>
+            <Audio src={SFX_WHOOSH} volume={0.14} />
+          </Sequence>
+        </React.Fragment>
+      ))}
+
+      {/* Música de fondo global */}
+      <Sequence from={0} durationInFrames={TOTAL_FRAMES}>
+        <Audio
+          src={BG_MUSIC}
+          volume={(f) =>
+            interpolate(
+              f,
+              [0, 20, 765, 790, TOTAL_FRAMES],
+              [0, 0.12, 0.12, 0.22, 0],
+              {
+                extrapolateLeft: "clamp",
+                extrapolateRight: "clamp",
+              }
+            )
+          }
+        />
       </Sequence>
 
       {/* Chrome discreto permanente */}
