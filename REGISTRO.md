@@ -12,3 +12,4 @@ Anota aquí cada música o efecto de sonido utilizado en los videos, indicando s
 | `public/ned/audio/nps/danielanps.mp3` | Voz | Audio personalizado (`danielanps.mp3`) proporcionado por el usuario | Uso comercial propio (NED) | 2026-11-23 |
 | `public/ned/audio/grandes-marcas/ElevenLabs_2026-11-24T15_50_13_Mrchepe_pvc_s50_sim75_v4.mp3` | Voz | ElevenLabs (`Mrchepe`) proporcionado por el usuario | Comercial (cuenta ElevenLabs del usuario) | 2026-11-24 |
 | `hyperframes/proyectos/marketplace-del-barrio/assets/audio/voz-1.mp3` .. `voz-7.mp3` | Voz | `edge-tts` (`es-CO-GonzaloNeural` vía `npm run voz-gratis`) | Audio generado con TTS gratuito (borrador inicial) | 2026-12-08 |
+| `remotion/public/ned/audio/marketplace-del-barrio/marketplacedelbarrio.mp3` | Voz | Locución final proporcionada por el usuario | Uso comercial propio (NED) | 2026-12-08 |

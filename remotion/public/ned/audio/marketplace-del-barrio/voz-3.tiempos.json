@@ -1,0 +1,36 @@
+{
+  "texto": "y lo agregan directo al carrito.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "y",
+      "inicioSeg": 0.098,
+      "finSeg": 0.205
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 0.241,
+      "finSeg": 0.301
+    },
+    {
+      "palabra": "agregan",
+      "inicioSeg": 0.301,
+      "finSeg": 0.634
+    },
+    {
+      "palabra": "directo",
+      "inicioSeg": 0.682,
+      "finSeg": 1.003
+    },
+    {
+      "palabra": "al",
+      "inicioSeg": 1.003,
+      "finSeg": 1.074
+    },
+    {
+      "palabra": "carrito",
+      "inicioSeg": 1.122,
+      "finSeg": 1.527
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "texto": "y al registrar la venta, tu cliente participa automáticamente en tus puntos, sorteos o regalos activos.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "y",
+      "inicioSeg": 0.095,
+      "finSeg": 0.209
+    },
+    {
+      "palabra": "al",
+      "inicioSeg": 0.232,
+      "finSeg": 0.311
+    },
+    {
+      "palabra": "registrar",
+      "inicioSeg": 0.311,
+      "finSeg": 0.743
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 0.766,
+      "finSeg": 0.834
+    },
+    {
+      "palabra": "venta",
+      "inicioSeg": 0.868,
+      "finSeg": 1.175
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 1.448,
+      "finSeg": 1.505
+    },
+    {
+      "palabra": "cliente",
+      "inicioSeg": 1.561,
+      "finSeg": 1.811
+    },
+    {
+      "palabra": "participa",
+      "inicioSeg": 1.868,
+      "finSeg": 2.311
+    },
+    {
+      "palabra": "automáticamente",
+      "inicioSeg": 2.311,
+      "finSeg": 3.027
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 3.027,
+      "finSeg": 3.13
+    },
+    {
+      "palabra": "tus",
+      "inicioSeg": 3.141,
+      "finSeg": 3.277
+    },
+    {
+      "palabra": "puntos",
+      "inicioSeg": 3.345,
+      "finSeg": 3.755
+    },
+    {
+      "palabra": "sorteos",
+      "inicioSeg": 3.97,
+      "finSeg": 4.459
+    },
+    {
+      "palabra": "o",
+      "inicioSeg": 4.459,
+      "finSeg": 4.493
+    },
+    {
+      "palabra": "regalos",
+      "inicioSeg": 4.527,
+      "finSeg": 4.868
+    },
+    {
+      "palabra": "activos",
+      "inicioSeg": 4.868,
+      "finSeg": 5.38
+    }
+  ]
+}

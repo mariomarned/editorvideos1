@@ -1,0 +1,471 @@
+{
+  "idioma": "es",
+  "texto": "El marketplace del barrio ya es una realidad en NED, y sin costo. Aquí tus vecinos encuentran desde la modista, el panadero y hasta el que arregla de todo. Buscan tu producto o servicio en la app, lo agregan al carrito. ¿Si no lo ven publicado? Te lo piden directo. Creas el pedido, cuadras pago y entrega. Y al registrar la venta, tu cliente participa automáticamente en tus puntos, sorteos o beneficios activos. ¡Así de simple y práctico! Descarga NED, crea tu negocio en segundos y pruébalo tú mismo antes de hacerlo público.",
+  "palabras": [
+    {
+      "palabra": "El",
+      "inicioSeg": 0.0,
+      "finSeg": 0.2
+    },
+    {
+      "palabra": "Marketplace",
+      "inicioSeg": 0.2,
+      "finSeg": 0.72
+    },
+    {
+      "palabra": "del",
+      "inicioSeg": 0.72,
+      "finSeg": 0.98
+    },
+    {
+      "palabra": "Barrio",
+      "inicioSeg": 0.98,
+      "finSeg": 1.34
+    },
+    {
+      "palabra": "ya",
+      "inicioSeg": 1.34,
+      "finSeg": 1.64
+    },
+    {
+      "palabra": "es",
+      "inicioSeg": 1.64,
+      "finSeg": 1.82
+    },
+    {
+      "palabra": "una",
+      "inicioSeg": 1.82,
+      "finSeg": 2.0
+    },
+    {
+      "palabra": "realidad",
+      "inicioSeg": 2.0,
+      "finSeg": 2.44
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 2.44,
+      "finSeg": 2.76
+    },
+    {
+      "palabra": "NED,",
+      "inicioSeg": 2.76,
+      "finSeg": 2.96
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 2.96,
+      "finSeg": 3.38
+    },
+    {
+      "palabra": "sin",
+      "inicioSeg": 3.38,
+      "finSeg": 3.58
+    },
+    {
+      "palabra": "costo.",
+      "inicioSeg": 3.58,
+      "finSeg": 4.48
+    },
+    {
+      "palabra": "Aquí",
+      "inicioSeg": 4.64,
+      "finSeg": 4.84
+    },
+    {
+      "palabra": "tus",
+      "inicioSeg": 4.84,
+      "finSeg": 5.08
+    },
+    {
+      "palabra": "vecinos",
+      "inicioSeg": 5.08,
+      "finSeg": 5.5
+    },
+    {
+      "palabra": "encuentran",
+      "inicioSeg": 5.64,
+      "finSeg": 6.06
+    },
+    {
+      "palabra": "desde",
+      "inicioSeg": 6.06,
+      "finSeg": 6.34
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 6.34,
+      "finSeg": 6.52
+    },
+    {
+      "palabra": "modista,",
+      "inicioSeg": 6.52,
+      "finSeg": 7.1
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 7.32,
+      "finSeg": 7.46
+    },
+    {
+      "palabra": "panadero",
+      "inicioSeg": 7.46,
+      "finSeg": 8.0
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 8.0,
+      "finSeg": 8.28
+    },
+    {
+      "palabra": "hasta",
+      "inicioSeg": 8.28,
+      "finSeg": 8.52
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 8.52,
+      "finSeg": 8.7
+    },
+    {
+      "palabra": "que",
+      "inicioSeg": 8.7,
+      "finSeg": 8.76
+    },
+    {
+      "palabra": "arregla",
+      "inicioSeg": 8.76,
+      "finSeg": 9.2
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 9.2,
+      "finSeg": 9.36
+    },
+    {
+      "palabra": "todo.",
+      "inicioSeg": 9.36,
+      "finSeg": 9.82
+    },
+    {
+      "palabra": "Buscan",
+      "inicioSeg": 10.34,
+      "finSeg": 10.56
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 10.56,
+      "finSeg": 10.72
+    },
+    {
+      "palabra": "producto",
+      "inicioSeg": 10.72,
+      "finSeg": 11.12
+    },
+    {
+      "palabra": "o",
+      "inicioSeg": 11.12,
+      "finSeg": 11.38
+    },
+    {
+      "palabra": "servicio",
+      "inicioSeg": 11.38,
+      "finSeg": 11.64
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 11.64,
+      "finSeg": 11.88
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 11.88,
+      "finSeg": 12.0
+    },
+    {
+      "palabra": "app,",
+      "inicioSeg": 12.0,
+      "finSeg": 12.32
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 12.68,
+      "finSeg": 12.76
+    },
+    {
+      "palabra": "agregan",
+      "inicioSeg": 12.76,
+      "finSeg": 13.16
+    },
+    {
+      "palabra": "al",
+      "inicioSeg": 13.16,
+      "finSeg": 13.3
+    },
+    {
+      "palabra": "carrito.",
+      "inicioSeg": 13.3,
+      "finSeg": 13.68
+    },
+    {
+      "palabra": "¿Si",
+      "inicioSeg": 14.14,
+      "finSeg": 14.24
+    },
+    {
+      "palabra": "no",
+      "inicioSeg": 14.24,
+      "finSeg": 14.4
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 14.4,
+      "finSeg": 14.5
+    },
+    {
+      "palabra": "ven",
+      "inicioSeg": 14.5,
+      "finSeg": 14.64
+    },
+    {
+      "palabra": "publicado?",
+      "inicioSeg": 14.64,
+      "finSeg": 15.22
+    },
+    {
+      "palabra": "te",
+      "inicioSeg": 15.58,
+      "finSeg": 15.66
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 15.66,
+      "finSeg": 15.78
+    },
+    {
+      "palabra": "piden",
+      "inicioSeg": 15.78,
+      "finSeg": 16.08
+    },
+    {
+      "palabra": "directo.",
+      "inicioSeg": 16.08,
+      "finSeg": 16.6
+    },
+    {
+      "palabra": "Creas",
+      "inicioSeg": 16.96,
+      "finSeg": 17.2
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 17.2,
+      "finSeg": 17.4
+    },
+    {
+      "palabra": "pedido,",
+      "inicioSeg": 17.4,
+      "finSeg": 17.82
+    },
+    {
+      "palabra": "cuadras",
+      "inicioSeg": 18.12,
+      "finSeg": 18.38
+    },
+    {
+      "palabra": "pago",
+      "inicioSeg": 18.38,
+      "finSeg": 18.78
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 18.78,
+      "finSeg": 19.04
+    },
+    {
+      "palabra": "entrega.",
+      "inicioSeg": 19.04,
+      "finSeg": 19.62
+    },
+    {
+      "palabra": "Y",
+      "inicioSeg": 19.86,
+      "finSeg": 19.94
+    },
+    {
+      "palabra": "al",
+      "inicioSeg": 19.94,
+      "finSeg": 20.02
+    },
+    {
+      "palabra": "registrar",
+      "inicioSeg": 20.02,
+      "finSeg": 20.48
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 20.48,
+      "finSeg": 20.68
+    },
+    {
+      "palabra": "venta,",
+      "inicioSeg": 20.68,
+      "finSeg": 21.06
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 21.22,
+      "finSeg": 21.26
+    },
+    {
+      "palabra": "cliente",
+      "inicioSeg": 21.26,
+      "finSeg": 21.7
+    },
+    {
+      "palabra": "participa",
+      "inicioSeg": 21.7,
+      "finSeg": 22.26
+    },
+    {
+      "palabra": "automáticamente",
+      "inicioSeg": 22.26,
+      "finSeg": 23.0
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 23.0,
+      "finSeg": 23.38
+    },
+    {
+      "palabra": "tus",
+      "inicioSeg": 23.38,
+      "finSeg": 23.56
+    },
+    {
+      "palabra": "puntos,",
+      "inicioSeg": 23.56,
+      "finSeg": 23.92
+    },
+    {
+      "palabra": "sorteos",
+      "inicioSeg": 24.28,
+      "finSeg": 24.7
+    },
+    {
+      "palabra": "o",
+      "inicioSeg": 24.7,
+      "finSeg": 24.94
+    },
+    {
+      "palabra": "beneficios",
+      "inicioSeg": 24.94,
+      "finSeg": 25.48
+    },
+    {
+      "palabra": "activos.",
+      "inicioSeg": 25.48,
+      "finSeg": 26.08
+    },
+    {
+      "palabra": "¡Así",
+      "inicioSeg": 26.34,
+      "finSeg": 26.72
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 26.72,
+      "finSeg": 26.9
+    },
+    {
+      "palabra": "simple",
+      "inicioSeg": 26.9,
+      "finSeg": 27.36
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 27.36,
+      "finSeg": 27.56
+    },
+    {
+      "palabra": "práctico!",
+      "inicioSeg": 27.56,
+      "finSeg": 28.08
+    },
+    {
+      "palabra": "Descarga",
+      "inicioSeg": 28.08,
+      "finSeg": 29.06
+    },
+    {
+      "palabra": "NED,",
+      "inicioSeg": 29.06,
+      "finSeg": 29.36
+    },
+    {
+      "palabra": "crea",
+      "inicioSeg": 29.92,
+      "finSeg": 30.1
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 30.1,
+      "finSeg": 30.24
+    },
+    {
+      "palabra": "negocio",
+      "inicioSeg": 30.24,
+      "finSeg": 30.66
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 30.66,
+      "finSeg": 30.76
+    },
+    {
+      "palabra": "segundos",
+      "inicioSeg": 30.76,
+      "finSeg": 31.2
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 31.2,
+      "finSeg": 31.5
+    },
+    {
+      "palabra": "pruébalo",
+      "inicioSeg": 31.5,
+      "finSeg": 31.94
+    },
+    {
+      "palabra": "tú",
+      "inicioSeg": 31.94,
+      "finSeg": 32.2
+    },
+    {
+      "palabra": "mismo",
+      "inicioSeg": 32.2,
+      "finSeg": 32.64
+    },
+    {
+      "palabra": "antes",
+      "inicioSeg": 32.64,
+      "finSeg": 33.02
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 33.02,
+      "finSeg": 33.18
+    },
+    {
+      "palabra": "hacerlo",
+      "inicioSeg": 33.18,
+      "finSeg": 33.4
+    },
+    {
+      "palabra": "público.",
+      "inicioSeg": 33.4,
+      "finSeg": 33.84
+    }
+  ]
+}

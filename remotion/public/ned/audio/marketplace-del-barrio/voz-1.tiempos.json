@@ -1,0 +1,151 @@
+{
+  "texto": "El marketplace del barrio ya es una realidad en Ned, y sin costo. Aquí tus vecinos encuentran desde la modista y el panadero, hasta el que arregla de todo.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "El",
+      "inicioSeg": 0.095,
+      "finSeg": 0.255
+    },
+    {
+      "palabra": "marketplace",
+      "inicioSeg": 0.277,
+      "finSeg": 0.766
+    },
+    {
+      "palabra": "del",
+      "inicioSeg": 0.8,
+      "finSeg": 0.891
+    },
+    {
+      "palabra": "barrio",
+      "inicioSeg": 0.948,
+      "finSeg": 1.152
+    },
+    {
+      "palabra": "ya",
+      "inicioSeg": 1.209,
+      "finSeg": 1.323
+    },
+    {
+      "palabra": "es",
+      "inicioSeg": 1.323,
+      "finSeg": 1.402
+    },
+    {
+      "palabra": "una",
+      "inicioSeg": 1.425,
+      "finSeg": 1.55
+    },
+    {
+      "palabra": "realidad",
+      "inicioSeg": 1.573,
+      "finSeg": 1.914
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 1.914,
+      "finSeg": 1.936
+    },
+    {
+      "palabra": "Ned",
+      "inicioSeg": 1.97,
+      "finSeg": 2.186
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 2.289,
+      "finSeg": 2.345
+    },
+    {
+      "palabra": "sin",
+      "inicioSeg": 2.357,
+      "finSeg": 2.561
+    },
+    {
+      "palabra": "costo",
+      "inicioSeg": 2.573,
+      "finSeg": 2.925
+    },
+    {
+      "palabra": "Aquí",
+      "inicioSeg": 3.773,
+      "finSeg": 4.011
+    },
+    {
+      "palabra": "tus",
+      "inicioSeg": 4.057,
+      "finSeg": 4.159
+    },
+    {
+      "palabra": "vecinos",
+      "inicioSeg": 4.182,
+      "finSeg": 4.545
+    },
+    {
+      "palabra": "encuentran",
+      "inicioSeg": 4.545,
+      "finSeg": 4.966
+    },
+    {
+      "palabra": "desde",
+      "inicioSeg": 5.0,
+      "finSeg": 5.17
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 5.205,
+      "finSeg": 5.273
+    },
+    {
+      "palabra": "modista",
+      "inicioSeg": 5.295,
+      "finSeg": 5.693
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 5.75,
+      "finSeg": 5.818
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 5.83,
+      "finSeg": 5.898
+    },
+    {
+      "palabra": "panadero",
+      "inicioSeg": 5.966,
+      "finSeg": 6.386
+    },
+    {
+      "palabra": "hasta",
+      "inicioSeg": 6.614,
+      "finSeg": 6.818
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 6.818,
+      "finSeg": 6.886
+    },
+    {
+      "palabra": "que",
+      "inicioSeg": 6.932,
+      "finSeg": 6.977
+    },
+    {
+      "palabra": "arregla",
+      "inicioSeg": 6.977,
+      "finSeg": 7.273
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 7.295,
+      "finSeg": 7.352
+    },
+    {
+      "palabra": "todo",
+      "inicioSeg": 7.398,
+      "finSeg": 7.614
+    }
+  ]
+}

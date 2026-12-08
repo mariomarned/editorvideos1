@@ -1,0 +1,96 @@
+{
+  "texto": "Así de simple y práctico. Descarga Ned, crea tu negocio y pruébalo tú mismo antes de hacerlo público.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "Así",
+      "inicioSeg": 0.098,
+      "finSeg": 0.36
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 0.407,
+      "finSeg": 0.443
+    },
+    {
+      "palabra": "simple",
+      "inicioSeg": 0.467,
+      "finSeg": 0.764
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 0.764,
+      "finSeg": 0.8
+    },
+    {
+      "palabra": "práctico",
+      "inicioSeg": 0.86,
+      "finSeg": 1.336
+    },
+    {
+      "palabra": "Descarga",
+      "inicioSeg": 2.214,
+      "finSeg": 2.714
+    },
+    {
+      "palabra": "Ned",
+      "inicioSeg": 2.75,
+      "finSeg": 3.0
+    },
+    {
+      "palabra": "crea",
+      "inicioSeg": 3.25,
+      "finSeg": 3.405
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 3.464,
+      "finSeg": 3.536
+    },
+    {
+      "palabra": "negocio",
+      "inicioSeg": 3.571,
+      "finSeg": 3.94
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 3.952,
+      "finSeg": 3.952
+    },
+    {
+      "palabra": "pruébalo",
+      "inicioSeg": 4.024,
+      "finSeg": 4.286
+    },
+    {
+      "palabra": "tú",
+      "inicioSeg": 4.357,
+      "finSeg": 4.417
+    },
+    {
+      "palabra": "mismo",
+      "inicioSeg": 4.44,
+      "finSeg": 4.726
+    },
+    {
+      "palabra": "antes",
+      "inicioSeg": 4.726,
+      "finSeg": 4.94
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 4.976,
+      "finSeg": 5.036
+    },
+    {
+      "palabra": "hacerlo",
+      "inicioSeg": 5.036,
+      "finSeg": 5.321
+    },
+    {
+      "palabra": "público",
+      "inicioSeg": 5.393,
+      "finSeg": 5.786
+    }
+  ]
+}

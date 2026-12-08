@@ -9,6 +9,7 @@ import { NpsReel } from "./proyectos/ned/02-nps/NpsReel";
 import { GrandesMarcasReel } from "./proyectos/ned/03-grandes-marcas/GrandesMarcasReel";
 import { HagamosCuentasReel } from "./proyectos/ned/04-hagamoscuentas/HagamosCuentasReel";
 import { SimpleComoIaReel } from "./proyectos/ned/05-simple-como-ia/SimpleComoIaReel";
+import { MarketplaceDelBarrioReel } from "./proyectos/ned/06-marketplace-del-barrio/MarketplaceDelBarrioReel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -61,6 +62,17 @@ export const RemotionRoot: React.FC = () => {
           fps={MARCA_NED.video.fps}
           width={MARCA_NED.video.vertical.width}
           height={MARCA_NED.video.vertical.height}
+        />
+        <Composition
+          id="NedMarketplaceDelBarrioReel"
+          component={MarketplaceDelBarrioReel}
+          durationInFrames={1106}
+          fps={MARCA_NED.video.fps}
+          width={MARCA_NED.video.vertical.width}
+          height={MARCA_NED.video.vertical.height}
+          defaultProps={{
+            etiquetaCabecera: "SIN COSTO",
+          }}
         />
       </Folder>
 

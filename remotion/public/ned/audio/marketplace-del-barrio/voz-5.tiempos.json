@@ -1,0 +1,41 @@
+{
+  "texto": "Creas el pedido, cuadras pago y entrega...",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "Creas",
+      "inicioSeg": 0.098,
+      "finSeg": 0.431
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 0.431,
+      "finSeg": 0.514
+    },
+    {
+      "palabra": "pedido",
+      "inicioSeg": 0.574,
+      "finSeg": 0.931
+    },
+    {
+      "palabra": "cuadras",
+      "inicioSeg": 1.169,
+      "finSeg": 1.467
+    },
+    {
+      "palabra": "pago",
+      "inicioSeg": 1.526,
+      "finSeg": 1.729
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 1.752,
+      "finSeg": 1.812
+    },
+    {
+      "palabra": "entrega",
+      "inicioSeg": 1.812,
+      "finSeg": 2.264
+    }
+  ]
+}

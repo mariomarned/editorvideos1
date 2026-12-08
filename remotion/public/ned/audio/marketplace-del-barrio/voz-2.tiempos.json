@@ -1,0 +1,46 @@
+{
+  "texto": "Buscan tu producto o servicio en la app...",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "Buscan",
+      "inicioSeg": 0.098,
+      "finSeg": 0.455
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 0.49,
+      "finSeg": 0.55
+    },
+    {
+      "palabra": "producto",
+      "inicioSeg": 0.61,
+      "finSeg": 1.038
+    },
+    {
+      "palabra": "o",
+      "inicioSeg": 1.038,
+      "finSeg": 1.098
+    },
+    {
+      "palabra": "servicio",
+      "inicioSeg": 1.121,
+      "finSeg": 1.526
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 1.526,
+      "finSeg": 1.562
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 1.574,
+      "finSeg": 1.657
+    },
+    {
+      "palabra": "app",
+      "inicioSeg": 1.657,
+      "finSeg": 1.848
+    }
+  ]
+}
