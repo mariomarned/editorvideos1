@@ -37,3 +37,8 @@
   - Composición `NedHagamosCuentasReel` (`1080×1920`, 30 fps, `1680` frames / `56.00 s`) con estética Soft Neubrutalism + Corporate Memphis (`theme.ts`, `NeubrutalCard.tsx`, `UrbanPresenter.tsx` con lip-sync automático por amplitud de audio y `Plus Jakarta Sans` via `@remotion/google-fonts`).
   - Audio placeholder silencioso de 56 s en `remotion/public/ned/audio/hagamoscuentas/voiceover.mp3` y guion completo en `remotion/guiones/ned/04-hagamoscuentas.md`.
 - Creación de la versión equivalente en **HyperFrames** (`hyperframes/proyectos/hagamoscuentas/`, `64.00 s`, `1080×1920`) con GSAP, audio de ElevenLabs desde los `2.00 s`, efectos SFX (`pop.mp3`, `whoosh.mp3`), entrada direccional + barrido de brillo en tarjetas y `footerNED.png`, validada con `npm run hf:check -- hagamoscuentas`.
+
+## 2026-12-08
+- Creación del proyecto **Marketplace del Barrio** en **HyperFrames** (`hyperframes/proyectos/marketplace-del-barrio/`, `1080×1920`, `30 fps`, `36.50 s`):
+  - Animación por capas y máscaras GSAP sobre las 7 ilustraciones (`assets/imagenes/1.jpeg`–`7.jpeg`): caída de píldora y pulso por comerciante, cuadrícula 2×2 con zoom-in secuencial, tap con doble onda expansiva magenta sobre el carrito, burbuja `¡Se lo tengo!`, factura con impacto/brillo en sello `FACTURA PAGADA`, cliente celebrando con 3 beneficios sincronizados (`+150 Puntos`, `Boleta Sorteo`, `Regalo Activo`) y cierre con enfoque en `MODO PRUEBA → PÚBLICO` y `nedleal`.
+  - Locución por escena generada con `edge-tts` (`voz-1.mp3`–`voz-7.mp3`), música de fondo (`musica-fondo.mp3`), SFX (`pop.mp3`, `whoosh.mp3`), guion en `hyperframes/guiones/marketplace-del-barrio.md`, validado con `npm run hf:check -- marketplace-del-barrio` y renderizado en `hyperframes/out/marketplace-del-barrio.mp4`.

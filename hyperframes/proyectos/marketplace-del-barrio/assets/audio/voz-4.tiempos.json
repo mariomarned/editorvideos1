@@ -1,0 +1,76 @@
+{
+  "texto": "¿No lo ven publicado? Te lo piden directo y tú respondes: ¡Se lo tengo!",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "No",
+      "inicioSeg": 0.098,
+      "finSeg": 0.229
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 0.264,
+      "finSeg": 0.336
+    },
+    {
+      "palabra": "ven",
+      "inicioSeg": 0.348,
+      "finSeg": 0.443
+    },
+    {
+      "palabra": "publicado",
+      "inicioSeg": 0.455,
+      "finSeg": 0.99
+    },
+    {
+      "palabra": "Te",
+      "inicioSeg": 1.845,
+      "finSeg": 1.952
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 1.988,
+      "finSeg": 2.059
+    },
+    {
+      "palabra": "piden",
+      "inicioSeg": 2.131,
+      "finSeg": 2.321
+    },
+    {
+      "palabra": "directo",
+      "inicioSeg": 2.369,
+      "finSeg": 2.714
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 2.726,
+      "finSeg": 2.762
+    },
+    {
+      "palabra": "tú",
+      "inicioSeg": 2.821,
+      "finSeg": 2.905
+    },
+    {
+      "palabra": "respondes",
+      "inicioSeg": 2.94,
+      "finSeg": 3.559
+    },
+    {
+      "palabra": "Se",
+      "inicioSeg": 3.762,
+      "finSeg": 3.893
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 3.929,
+      "finSeg": 4.0
+    },
+    {
+      "palabra": "tengo",
+      "inicioSeg": 4.06,
+      "finSeg": 4.333
+    }
+  ]
+}
