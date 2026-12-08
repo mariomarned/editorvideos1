@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>NED — Marketplace del Barrio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg: #0e0c14;
+        --primary: #c4227d;
+        --accent: #ffe700;
+        --text: #ffffff;
+        --text-secondary: #cbd5e1;
+        --card-bg: rgba(14, 12, 20, 0.9);
+        --border: rgba(255, 255, 255, 0.16);
+        --font-body: "Nunito", -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-title: "Nunito", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--font-body);
+      }
+
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 20% 22%, rgba(196, 34, 125, 0.36) 0%, rgba(196, 34, 125, 0) 52%),
+          radial-gradient(circle at 82% 70%, rgba(255, 231, 0, 0.16) 0%, rgba(255, 231, 0, 0) 46%),
+          var(--bg);
+      }
+
+      .glow-orb {
+        position: absolute;
+        border-radius: 999px;
+        pointer-events: none;
+      }
+
+      .glow-orb--magenta {
+        width: 560px;
+        height: 560px;
+        top: -120px;
+        right: -140px;
+        background: radial-gradient(circle, rgba(196, 34, 125, 0.45) 0%, rgba(196, 34, 125, 0) 70%);
+      }
+
+      .glow-orb--yellow {
+        width: 480px;
+        height: 480px;
+        bottom: 180px;
+        left: -160px;
+        background: radial-gradient(circle, rgba(255, 231, 0, 0.22) 0%, rgba(255, 231, 0, 0) 72%);
+      }
+
+      .stage {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        height: 100%;
+        padding: 240px 160px 660px 160px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        text-align: center;
+      }
+
+      .brand-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .logo-wrap {
+        padding: 22px 38px;
+        border-radius: 34px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 2px solid var(--border);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      .logo-img {
+        display: block;
+        width: 300px;
+        height: auto;
+      }
+
+      .pill-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 30px;
+        border-radius: 999px;
+        background: var(--primary);
+        color: var(--text);
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        box-shadow: 0 12px 32px rgba(196, 34, 125, 0.45);
+      }
+
+      .pill-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 999px;
+        background: var(--accent);
+      }
+
+      .headline-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        max-width: 780px;
+      }
+
+      .headline {
+        font-family: var(--font-title);
+        font-size: 74px;
+        font-weight: 900;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        color: var(--text);
+      }
+
+      .headline .highlight-yellow {
+        color: var(--accent);
+      }
+
+      .subcopy {
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 1.38;
+        color: var(--text-secondary);
+        max-width: 720px;
+      }
+
+      .cta-card {
+        width: 100%;
+        max-width: 680px;
+        padding: 24px 28px;
+        border-radius: 30px;
+        background: var(--card-bg);
+        border: 2px solid rgba(255, 231, 0, 0.45);
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+
+      .cta-left {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        text-align: left;
+      }
+
+      .cta-icon {
+        width: 68px;
+        height: 68px;
+        border-radius: 18px;
+        object-fit: contain;
+        background: rgba(255, 255, 255, 0.06);
+        padding: 8px;
+      }
+
+      .cta-url {
+        font-family: var(--font-title);
+        font-size: 34px;
+        font-weight: 800;
+        color: var(--accent);
+        line-height: 1.1;
+      }
+
+      .cta-handle {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--text-secondary);
+        margin-top: 4px;
+      }
+
+      .cta-tag {
+        padding: 14px 24px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #14111d;
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="6"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div class="glow-orb glow-orb--magenta"></div>
+      <div class="glow-orb glow-orb--yellow"></div>
+
+      <main id="main-stage" class="stage">
+        <section id="beat-brand" class="brand-block">
+          <div id="logo-wrap" class="logo-wrap">
+            <img class="logo-img" src="assets/logoned5.png" alt="Logo NED" />
+          </div>
+          <div id="pill-badge" class="pill-badge">
+            <span class="pill-dot"></span>
+            <span>NED · Nuevo Proyecto</span>
+          </div>
+        </section>
+
+        <section id="beat-headline" class="headline-block">
+          <h1 class="headline">
+            <span class="line-1">Marketplace</span><br />
+            <span class="line-2 highlight-yellow">del Barrio</span>
+          </h1>
+          <p id="subcopy" class="subcopy">
+            Más clientes · Más ventas · Más juntos
+          </p>
+        </section>
+
+        <section id="beat-cta" class="cta-card">
+          <div class="cta-left">
+            <img class="cta-icon" src="assets/LogoNEDico.png" alt="Icono NED" />
+            <div>
+              <div class="cta-url">www.ned.mobi</div>
+              <div class="cta-handle">@ned</div>
+            </div>
+          </div>
+          <div class="cta-tag">Próximamente</div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo(
+        "#logo-wrap",
+        { scale: 0.96, y: 10 },
+        { scale: 1, y: 0, duration: 0.5, ease: "power3.out" },
+        0
+      )
+        .fromTo(
+          "#pill-badge",
+          { opacity: 0, y: 18, scale: 0.94 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.6)" },
+          0.35
+        )
+        .fromTo(
+          ".line-1",
+          { opacity: 0, y: 24 },
+          { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+          1.0
+        )
+        .fromTo(
+          ".line-2",
+          { opacity: 0, y: 24, scale: 0.95 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.5)" },
+          1.35
+        )
+        .fromTo(
+          "#subcopy",
+          { opacity: 0, y: 16 },
+          { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" },
+          1.85
+        )
+        .fromTo(
+          "#beat-cta",
+          { opacity: 0, y: 28, scale: 0.96 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "power3.out" },
+          2.6
+        )
+        .to({}, { duration: 1.0 }, 5.0);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
