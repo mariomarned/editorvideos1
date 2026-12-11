@@ -1,0 +1,91 @@
+{
+  "texto": "Tecnología profesional, simple y sin costo para el comercio local. NED: disfruta el poder de la Lealtad.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "Tecnología",
+      "inicioSeg": 0.086,
+      "finSeg": 0.487
+    },
+    {
+      "palabra": "profesional",
+      "inicioSeg": 0.532,
+      "finSeg": 1.023
+    },
+    {
+      "palabra": "simple",
+      "inicioSeg": 1.202,
+      "finSeg": 1.461
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 1.47,
+      "finSeg": 1.488
+    },
+    {
+      "palabra": "sin",
+      "inicioSeg": 1.496,
+      "finSeg": 1.648
+    },
+    {
+      "palabra": "costo",
+      "inicioSeg": 1.666,
+      "finSeg": 1.862
+    },
+    {
+      "palabra": "para",
+      "inicioSeg": 1.898,
+      "finSeg": 1.996
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 2.005,
+      "finSeg": 2.05
+    },
+    {
+      "palabra": "comercio",
+      "inicioSeg": 2.086,
+      "finSeg": 2.336
+    },
+    {
+      "palabra": "local",
+      "inicioSeg": 2.362,
+      "finSeg": 2.639
+    },
+    {
+      "palabra": "NED",
+      "inicioSeg": 3.268,
+      "finSeg": 3.545
+    },
+    {
+      "palabra": "disfruta",
+      "inicioSeg": 3.714,
+      "finSeg": 4.018
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 4.018,
+      "finSeg": 4.045
+    },
+    {
+      "palabra": "poder",
+      "inicioSeg": 4.098,
+      "finSeg": 4.241
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 4.268,
+      "finSeg": 4.312
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 4.339,
+      "finSeg": 4.393
+    },
+    {
+      "palabra": "Lealtad",
+      "inicioSeg": 4.411,
+      "finSeg": 4.768
+    }
+  ]
+}

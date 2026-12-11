@@ -10,6 +10,7 @@ import { GrandesMarcasReel } from "./proyectos/ned/03-grandes-marcas/GrandesMarc
 import { HagamosCuentasReel } from "./proyectos/ned/04-hagamoscuentas/HagamosCuentasReel";
 import { SimpleComoIaReel } from "./proyectos/ned/05-simple-como-ia/SimpleComoIaReel";
 import { MarketplaceDelBarrioReel } from "./proyectos/ned/06-marketplace-del-barrio/MarketplaceDelBarrioReel";
+import { EfectoredReel } from "./proyectos/ned/07-efectored/EfectoredReel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -72,6 +73,18 @@ export const RemotionRoot: React.FC = () => {
           height={MARCA_NED.video.vertical.height}
           defaultProps={{
             etiquetaCabecera: "SIN COSTO",
+          }}
+        />
+        <Composition
+          id="NedEfectoredReel"
+          component={EfectoredReel}
+          durationInFrames={1044}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{
+            etiquetaCabecera: "EFECTO DE RED",
+            mostrarSubtitulos: true,
           }}
         />
       </Folder>

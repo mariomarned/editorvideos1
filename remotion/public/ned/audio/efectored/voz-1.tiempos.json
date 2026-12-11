@@ -1,0 +1,81 @@
+{
+  "texto": "El comercio digital que creamos entre todos nace aquí, en el negocio de tu barrio.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "El",
+      "inicioSeg": 0.098,
+      "finSeg": 0.252
+    },
+    {
+      "palabra": "comercio",
+      "inicioSeg": 0.3,
+      "finSeg": 0.633
+    },
+    {
+      "palabra": "digital",
+      "inicioSeg": 0.693,
+      "finSeg": 1.05
+    },
+    {
+      "palabra": "que",
+      "inicioSeg": 1.098,
+      "finSeg": 1.157
+    },
+    {
+      "palabra": "creamos",
+      "inicioSeg": 1.217,
+      "finSeg": 1.574
+    },
+    {
+      "palabra": "entre",
+      "inicioSeg": 1.574,
+      "finSeg": 1.788
+    },
+    {
+      "palabra": "todos",
+      "inicioSeg": 1.86,
+      "finSeg": 2.014
+    },
+    {
+      "palabra": "nace",
+      "inicioSeg": 2.05,
+      "finSeg": 2.264
+    },
+    {
+      "palabra": "aquí",
+      "inicioSeg": 2.264,
+      "finSeg": 2.538
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 2.8,
+      "finSeg": 2.907
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 2.919,
+      "finSeg": 2.99
+    },
+    {
+      "palabra": "negocio",
+      "inicioSeg": 3.038,
+      "finSeg": 3.371
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 3.371,
+      "finSeg": 3.431
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 3.479,
+      "finSeg": 3.538
+    },
+    {
+      "palabra": "barrio",
+      "inicioSeg": 3.598,
+      "finSeg": 3.895
+    }
+  ]
+}

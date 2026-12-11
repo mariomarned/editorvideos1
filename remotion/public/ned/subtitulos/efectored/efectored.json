@@ -1,0 +1,406 @@
+{
+  "idioma": "es",
+  "texto": "El comercio digital que creamos entre todos nace aquí, en el negocio de tu barrio. Un comercio usa NED con sus clientes. Se lo recomienda a otro negocio cercano. Sus clientes lo comparten con más personas y otros negocios. Así crece una red viva en la que encuentras productos y servicios locales, mientras ganas puntos, descuentos, sorteos, premios por misiones y por referir. Tecnología profesional, simple y sin costo para el comercio local. NED, disfruta el poder de la Lealtad.",
+  "palabras": [
+    {
+      "palabra": "El",
+      "inicioSeg": 2.0,
+      "finSeg": 2.16
+    },
+    {
+      "palabra": "comercio",
+      "inicioSeg": 2.16,
+      "finSeg": 2.58
+    },
+    {
+      "palabra": "digital",
+      "inicioSeg": 2.58,
+      "finSeg": 3.02
+    },
+    {
+      "palabra": "que",
+      "inicioSeg": 3.02,
+      "finSeg": 3.22
+    },
+    {
+      "palabra": "creamos",
+      "inicioSeg": 3.22,
+      "finSeg": 3.6
+    },
+    {
+      "palabra": "entre",
+      "inicioSeg": 3.6,
+      "finSeg": 3.9
+    },
+    {
+      "palabra": "todos",
+      "inicioSeg": 3.9,
+      "finSeg": 4.32
+    },
+    {
+      "palabra": "nace",
+      "inicioSeg": 4.32,
+      "finSeg": 4.86
+    },
+    {
+      "palabra": "aquí,",
+      "inicioSeg": 4.86,
+      "finSeg": 5.28
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 5.56,
+      "finSeg": 5.76
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 5.76,
+      "finSeg": 5.9
+    },
+    {
+      "palabra": "negocio",
+      "inicioSeg": 5.9,
+      "finSeg": 6.38
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 6.38,
+      "finSeg": 6.54
+    },
+    {
+      "palabra": "tu",
+      "inicioSeg": 6.54,
+      "finSeg": 6.68
+    },
+    {
+      "palabra": "barrio.",
+      "inicioSeg": 6.68,
+      "finSeg": 7.1
+    },
+    {
+      "palabra": "Un",
+      "inicioSeg": 7.46,
+      "finSeg": 7.6
+    },
+    {
+      "palabra": "comercio",
+      "inicioSeg": 7.6,
+      "finSeg": 8.1
+    },
+    {
+      "palabra": "usa",
+      "inicioSeg": 8.1,
+      "finSeg": 8.48
+    },
+    {
+      "palabra": "NED",
+      "inicioSeg": 8.48,
+      "finSeg": 8.76
+    },
+    {
+      "palabra": "con",
+      "inicioSeg": 8.76,
+      "finSeg": 9.0
+    },
+    {
+      "palabra": "sus",
+      "inicioSeg": 9.0,
+      "finSeg": 9.2
+    },
+    {
+      "palabra": "clientes.",
+      "inicioSeg": 9.2,
+      "finSeg": 9.68
+    },
+    {
+      "palabra": "Se",
+      "inicioSeg": 10.0,
+      "finSeg": 10.1
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 10.1,
+      "finSeg": 10.22
+    },
+    {
+      "palabra": "recomienda",
+      "inicioSeg": 10.22,
+      "finSeg": 10.76
+    },
+    {
+      "palabra": "a",
+      "inicioSeg": 10.76,
+      "finSeg": 11.04
+    },
+    {
+      "palabra": "otro",
+      "inicioSeg": 11.04,
+      "finSeg": 11.3
+    },
+    {
+      "palabra": "negocio",
+      "inicioSeg": 11.3,
+      "finSeg": 11.76
+    },
+    {
+      "palabra": "cercano.",
+      "inicioSeg": 11.76,
+      "finSeg": 12.26
+    },
+    {
+      "palabra": "Sus",
+      "inicioSeg": 12.62,
+      "finSeg": 12.74
+    },
+    {
+      "palabra": "clientes",
+      "inicioSeg": 12.74,
+      "finSeg": 13.24
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 13.24,
+      "finSeg": 13.38
+    },
+    {
+      "palabra": "comparten",
+      "inicioSeg": 13.38,
+      "finSeg": 13.86
+    },
+    {
+      "palabra": "con",
+      "inicioSeg": 13.86,
+      "finSeg": 14.08
+    },
+    {
+      "palabra": "más",
+      "inicioSeg": 14.08,
+      "finSeg": 14.38
+    },
+    {
+      "palabra": "personas",
+      "inicioSeg": 14.38,
+      "finSeg": 14.82
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 14.82,
+      "finSeg": 15.18
+    },
+    {
+      "palabra": "otros",
+      "inicioSeg": 15.18,
+      "finSeg": 15.44
+    },
+    {
+      "palabra": "negocios.",
+      "inicioSeg": 15.44,
+      "finSeg": 15.94
+    },
+    {
+      "palabra": "Así",
+      "inicioSeg": 16.38,
+      "finSeg": 16.7
+    },
+    {
+      "palabra": "crece",
+      "inicioSeg": 16.7,
+      "finSeg": 17.12
+    },
+    {
+      "palabra": "una",
+      "inicioSeg": 17.12,
+      "finSeg": 17.36
+    },
+    {
+      "palabra": "red",
+      "inicioSeg": 17.36,
+      "finSeg": 17.76
+    },
+    {
+      "palabra": "viva",
+      "inicioSeg": 17.76,
+      "finSeg": 18.16
+    },
+    {
+      "palabra": "en",
+      "inicioSeg": 18.16,
+      "finSeg": 18.6
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 18.6,
+      "finSeg": 18.68
+    },
+    {
+      "palabra": "que",
+      "inicioSeg": 18.68,
+      "finSeg": 18.82
+    },
+    {
+      "palabra": "encuentras",
+      "inicioSeg": 18.82,
+      "finSeg": 19.24
+    },
+    {
+      "palabra": "productos",
+      "inicioSeg": 19.24,
+      "finSeg": 19.66
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 19.66,
+      "finSeg": 19.96
+    },
+    {
+      "palabra": "servicios",
+      "inicioSeg": 19.96,
+      "finSeg": 20.34
+    },
+    {
+      "palabra": "locales,",
+      "inicioSeg": 20.34,
+      "finSeg": 21.16
+    },
+    {
+      "palabra": "mientras",
+      "inicioSeg": 21.16,
+      "finSeg": 21.46
+    },
+    {
+      "palabra": "ganas",
+      "inicioSeg": 21.46,
+      "finSeg": 21.84
+    },
+    {
+      "palabra": "puntos,",
+      "inicioSeg": 21.84,
+      "finSeg": 22.18
+    },
+    {
+      "palabra": "descuentos,",
+      "inicioSeg": 22.56,
+      "finSeg": 23.2
+    },
+    {
+      "palabra": "sorteos,",
+      "inicioSeg": 23.48,
+      "finSeg": 24.02
+    },
+    {
+      "palabra": "premios",
+      "inicioSeg": 24.36,
+      "finSeg": 24.68
+    },
+    {
+      "palabra": "por",
+      "inicioSeg": 24.68,
+      "finSeg": 24.88
+    },
+    {
+      "palabra": "misiones",
+      "inicioSeg": 24.88,
+      "finSeg": 25.48
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 25.48,
+      "finSeg": 25.7
+    },
+    {
+      "palabra": "por",
+      "inicioSeg": 25.7,
+      "finSeg": 25.88
+    },
+    {
+      "palabra": "referir.",
+      "inicioSeg": 25.88,
+      "finSeg": 26.38
+    },
+    {
+      "palabra": "Tecnología",
+      "inicioSeg": 26.7,
+      "finSeg": 27.24
+    },
+    {
+      "palabra": "profesional,",
+      "inicioSeg": 27.24,
+      "finSeg": 27.88
+    },
+    {
+      "palabra": "simple",
+      "inicioSeg": 28.24,
+      "finSeg": 28.66
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 28.66,
+      "finSeg": 29.0
+    },
+    {
+      "palabra": "sin",
+      "inicioSeg": 29.0,
+      "finSeg": 29.22
+    },
+    {
+      "palabra": "costo",
+      "inicioSeg": 29.22,
+      "finSeg": 29.66
+    },
+    {
+      "palabra": "para",
+      "inicioSeg": 29.66,
+      "finSeg": 29.84
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 29.84,
+      "finSeg": 29.96
+    },
+    {
+      "palabra": "comercio",
+      "inicioSeg": 29.96,
+      "finSeg": 30.4
+    },
+    {
+      "palabra": "local.",
+      "inicioSeg": 30.4,
+      "finSeg": 30.7
+    },
+    {
+      "palabra": "NED,",
+      "inicioSeg": 30.7,
+      "finSeg": 31.5
+    },
+    {
+      "palabra": "disfruta",
+      "inicioSeg": 31.84,
+      "finSeg": 32.5
+    },
+    {
+      "palabra": "el",
+      "inicioSeg": 32.5,
+      "finSeg": 32.64
+    },
+    {
+      "palabra": "poder",
+      "inicioSeg": 32.64,
+      "finSeg": 33.0
+    },
+    {
+      "palabra": "de",
+      "inicioSeg": 33.0,
+      "finSeg": 33.2
+    },
+    {
+      "palabra": "la",
+      "inicioSeg": 33.2,
+      "finSeg": 33.32
+    },
+    {
+      "palabra": "Lealtad.",
+      "inicioSeg": 33.32,
+      "finSeg": 33.84
+    }
+  ]
+}

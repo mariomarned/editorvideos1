@@ -1,0 +1,81 @@
+{
+  "texto": "...y los clientes lo comparten con más personas y locales. Así crece una red viva.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "y",
+      "inicioSeg": 0.095,
+      "finSeg": 0.206
+    },
+    {
+      "palabra": "los",
+      "inicioSeg": 0.24,
+      "finSeg": 0.374
+    },
+    {
+      "palabra": "clientes",
+      "inicioSeg": 0.418,
+      "finSeg": 0.753
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 0.798,
+      "finSeg": 0.854
+    },
+    {
+      "palabra": "comparten",
+      "inicioSeg": 0.898,
+      "finSeg": 1.3
+    },
+    {
+      "palabra": "con",
+      "inicioSeg": 1.322,
+      "finSeg": 1.4
+    },
+    {
+      "palabra": "más",
+      "inicioSeg": 1.434,
+      "finSeg": 1.568
+    },
+    {
+      "palabra": "personas",
+      "inicioSeg": 1.624,
+      "finSeg": 2.037
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 2.037,
+      "finSeg": 2.07
+    },
+    {
+      "palabra": "locales",
+      "inicioSeg": 2.104,
+      "finSeg": 2.595
+    },
+    {
+      "palabra": "Así",
+      "inicioSeg": 3.404,
+      "finSeg": 3.661
+    },
+    {
+      "palabra": "crece",
+      "inicioSeg": 3.716,
+      "finSeg": 3.94
+    },
+    {
+      "palabra": "una",
+      "inicioSeg": 3.94,
+      "finSeg": 4.051
+    },
+    {
+      "palabra": "red",
+      "inicioSeg": 4.085,
+      "finSeg": 4.219
+    },
+    {
+      "palabra": "viva",
+      "inicioSeg": 4.23,
+      "finSeg": 4.475
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "texto": "Un comercio usa NED con sus clientes y se lo recomienda a otro negocio cercano...",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "Un",
+      "inicioSeg": 0.098,
+      "finSeg": 0.276
+    },
+    {
+      "palabra": "comercio",
+      "inicioSeg": 0.3,
+      "finSeg": 0.657
+    },
+    {
+      "palabra": "usa",
+      "inicioSeg": 0.657,
+      "finSeg": 0.812
+    },
+    {
+      "palabra": "NED",
+      "inicioSeg": 0.848,
+      "finSeg": 0.943
+    },
+    {
+      "palabra": "con",
+      "inicioSeg": 0.99,
+      "finSeg": 1.074
+    },
+    {
+      "palabra": "sus",
+      "inicioSeg": 1.098,
+      "finSeg": 1.276
+    },
+    {
+      "palabra": "clientes",
+      "inicioSeg": 1.324,
+      "finSeg": 1.788
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 1.8,
+      "finSeg": 1.848
+    },
+    {
+      "palabra": "se",
+      "inicioSeg": 1.86,
+      "finSeg": 1.967
+    },
+    {
+      "palabra": "lo",
+      "inicioSeg": 2.002,
+      "finSeg": 2.062
+    },
+    {
+      "palabra": "recomienda",
+      "inicioSeg": 2.098,
+      "finSeg": 2.49
+    },
+    {
+      "palabra": "a",
+      "inicioSeg": 2.49,
+      "finSeg": 2.514
+    },
+    {
+      "palabra": "otro",
+      "inicioSeg": 2.55,
+      "finSeg": 2.705
+    },
+    {
+      "palabra": "negocio",
+      "inicioSeg": 2.729,
+      "finSeg": 3.038
+    },
+    {
+      "palabra": "cercano",
+      "inicioSeg": 3.062,
+      "finSeg": 3.538
+    }
+  ]
+}

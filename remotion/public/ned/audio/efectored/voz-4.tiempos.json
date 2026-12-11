@@ -1,0 +1,81 @@
+{
+  "texto": "Encuentras productos y servicios locales, mientras ganas puntos, descuentos, sorteos, misiones y premios por referir.",
+  "voz": "es-CO-GonzaloNeural",
+  "palabras": [
+    {
+      "palabra": "Encuentras",
+      "inicioSeg": 0.084,
+      "finSeg": 0.447
+    },
+    {
+      "palabra": "productos",
+      "inicioSeg": 0.489,
+      "finSeg": 0.802
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 0.819,
+      "finSeg": 0.852
+    },
+    {
+      "palabra": "servicios",
+      "inicioSeg": 0.861,
+      "finSeg": 1.156
+    },
+    {
+      "palabra": "locales",
+      "inicioSeg": 1.182,
+      "finSeg": 1.579
+    },
+    {
+      "palabra": "mientras",
+      "inicioSeg": 1.765,
+      "finSeg": 2.009
+    },
+    {
+      "palabra": "ganas",
+      "inicioSeg": 2.026,
+      "finSeg": 2.204
+    },
+    {
+      "palabra": "puntos",
+      "inicioSeg": 2.246,
+      "finSeg": 2.567
+    },
+    {
+      "palabra": "descuentos",
+      "inicioSeg": 2.736,
+      "finSeg": 3.2
+    },
+    {
+      "palabra": "sorteos",
+      "inicioSeg": 3.344,
+      "finSeg": 3.792
+    },
+    {
+      "palabra": "misiones",
+      "inicioSeg": 3.969,
+      "finSeg": 4.273
+    },
+    {
+      "palabra": "y",
+      "inicioSeg": 4.281,
+      "finSeg": 4.315
+    },
+    {
+      "palabra": "premios",
+      "inicioSeg": 4.357,
+      "finSeg": 4.56
+    },
+    {
+      "palabra": "por",
+      "inicioSeg": 4.602,
+      "finSeg": 4.662
+    },
+    {
+      "palabra": "referir",
+      "inicioSeg": 4.67,
+      "finSeg": 4.957
+    }
+  ]
+}
