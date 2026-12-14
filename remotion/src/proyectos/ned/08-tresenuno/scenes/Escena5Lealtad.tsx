@@ -25,8 +25,8 @@ export const Escena5Lealtad: React.FC = () => {
         <AnimatedSceneImage
           src={REEL_ASSETS.escena5}
           durationInFrames={durationInFrames}
-          imageOffsetY={-165}
-          imageScaleMultiplier={1.14}
+          imageOffsetY={-280}
+          imageScaleMultiplier={1.2}
         >
           <FloatingBadge
             triggerFrame={badgeFrame}
@@ -35,7 +35,7 @@ export const Escena5Lealtad: React.FC = () => {
             rotateDeg={4}
             style={{
               right: 14,
-              top: "30%",
+              top: "20%",
             }}
           >
             {badgeText}

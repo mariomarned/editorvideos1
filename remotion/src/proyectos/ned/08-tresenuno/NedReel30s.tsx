@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile } from "remotion";
 import { FooterNed, ProgressBar } from "./components/NeoPrimitives";
+import { SubtitulosTresEnUno } from "./components/SubtitulosTresEnUno";
 import { Escena1Gancho } from "./scenes/Escena1Gancho";
 import { Escena2TresEnUno } from "./scenes/Escena2TresEnUno";
 import { Escena3Marketplace } from "./scenes/Escena3Marketplace";
@@ -68,6 +69,9 @@ export const NedReel30s: React.FC = () => {
 
       {/* Barra de progreso minimalista dentro del borde seguro superior */}
       <ProgressBar totalFrames={REEL_CONFIG.durationInFrames} />
+
+      {/* Subtítulos dinámicos palabra por palabra sobre el footer */}
+      <SubtitulosTresEnUno />
 
       {/* Footer oficial NED en la zona inferior (debajo del SafeZone) */}
       <FooterNed src={REEL_ASSETS.footer} />
