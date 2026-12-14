@@ -11,6 +11,8 @@ import { HagamosCuentasReel } from "./proyectos/ned/04-hagamoscuentas/HagamosCue
 import { SimpleComoIaReel } from "./proyectos/ned/05-simple-como-ia/SimpleComoIaReel";
 import { MarketplaceDelBarrioReel } from "./proyectos/ned/06-marketplace-del-barrio/MarketplaceDelBarrioReel";
 import { EfectoredReel } from "./proyectos/ned/07-efectored/EfectoredReel";
+import { NedReel30s } from "./proyectos/ned/08-tresenuno/NedReel30s";
+import { REEL_CONFIG } from "./proyectos/ned/08-tresenuno/timeline";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -86,6 +88,14 @@ export const RemotionRoot: React.FC = () => {
             etiquetaCabecera: "EFECTO DE RED",
             mostrarSubtitulos: true,
           }}
+        />
+        <Composition
+          id="NedReel30s"
+          component={NedReel30s}
+          durationInFrames={REEL_CONFIG.durationInFrames}
+          fps={REEL_CONFIG.fps}
+          width={REEL_CONFIG.width}
+          height={REEL_CONFIG.height}
         />
       </Folder>
 
